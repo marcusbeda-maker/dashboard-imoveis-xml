@@ -2,8 +2,8 @@
   "meta": {
     "fonte_oficial": "xml_vivareal",
     "url": "http://www.marcusbeda.com.br/feed/vivareal/yncz3b2guhkliqe9rx684t5fm78037_www.marcusbeda.com.br.xml",
-    "gerado_em_utc": "2026-12-08T21:12:42+00:00",
-    "total": 69,
+    "gerado_em_utc": "2026-12-09T14:28:14+00:00",
+    "total": 70,
     "regra_disponibilidade": "Se está no XML/feed oficial do site, está disponível para venda."
   },
   "imoveis": [
@@ -3383,6 +3383,57 @@
       "imagem_principal": "https://www.marcusbeda.com.br/imagens/imoveis/202611261343508344.png",
       "link": "https://www.marcusbeda.com.br/imovel/4412682/casas-2-quartos-venda-goiania-go-residencial-paulo-estrela",
       "whatsapp": "https://wa.me/5562981162705?text=Tenho%20interesse%20no%20im%C3%B3vel%2078i-%20Casa%20Paulo%20estrela_1%3A%20https%3A//www.marcusbeda.com.br/imovel/4412682/casas-2-quartos-venda-goiania-go-residencial-paulo-estrela"
+    },
+    {
+      "id": "4422750",
+      "listing_id": "47i-Casa Santo Hilário_1-4422750",
+      "titulo": "Casa 3 dormitórios para Venda em Goiânia, Santo Hilário, 3 dormitórios, 1 suíte, 2 banheiros, 1 vaga",
+      "referencia": "47i-Casa Santo Hilário_1",
+      "tipo": "Casa",
+      "finalidade": "venda",
+      "cidade": "Goiânia",
+      "bairro": "Santo Hilário",
+      "endereco": "Rua Doutor Romeu Cançado",
+      "numero": "Casa",
+      "complemento": "1",
+      "cep": "74780180",
+      "valor": "R$ 480.000",
+      "valor_num": 480000,
+      "dormitorios": "3",
+      "banheiros": "2",
+      "vagas": "1",
+      "suites": "1",
+      "area_privativa": "140 m²",
+      "area_total": "170 m²",
+      "area_terreno": "170 m²",
+      "descricao": "Casa no Santo Hilário Regiao Leste de Goiânia Casa Nova com ótima localização, aceita financiamento; Na melhor região do santo Hilário com Recanto das Minas Gerais;Uma casa com 140 M2 de área construída;Lote com 170 metros M2;Uma garagem com Área Gourmet;Sala é cozinha;Área de serviço;03 Quartos com Jardim de inverno e uma suíte;Piso todo no porcelanato;Ótimo acabamento.Valor de Venda:455.000,00 Marcus Béda Corretor de Imóveis Creci 23.15262.4141-5271Www.marcusbedacorretor.com",
+      "imagens": [
+        "https://www.marcusbeda.com.br/imagens/imoveis/202612081915499458.jpg",
+        "https://www.marcusbeda.com.br/imagens/imoveis/202612081915498091.jpg",
+        "https://www.marcusbeda.com.br/imagens/imoveis/202612081915496046.jpg",
+        "https://www.marcusbeda.com.br/imagens/imoveis/202612081915494382.jpg",
+        "https://www.marcusbeda.com.br/imagens/imoveis/202612081915493789.jpg",
+        "https://www.marcusbeda.com.br/imagens/imoveis/202612081915508225.jpg",
+        "https://www.marcusbeda.com.br/imagens/imoveis/202612081915501604.jpg",
+        "https://www.marcusbeda.com.br/imagens/imoveis/202612081915505575.jpg",
+        "https://www.marcusbeda.com.br/imagens/imoveis/202612081915507765.jpg",
+        "https://www.marcusbeda.com.br/imagens/imoveis/202612081915518924.jpg",
+        "https://www.marcusbeda.com.br/imagens/imoveis/202612081915511395.jpg",
+        "https://www.marcusbeda.com.br/imagens/imoveis/202612081915513036.jpg",
+        "https://www.marcusbeda.com.br/imagens/imoveis/202612081915517927.jpg",
+        "https://www.marcusbeda.com.br/imagens/imoveis/202612081915515550.jpg",
+        "https://www.marcusbeda.com.br/imagens/imoveis/20261208191552134.jpg",
+        "https://www.marcusbeda.com.br/imagens/imoveis/202612081915522101.jpg",
+        "https://www.marcusbeda.com.br/imagens/imoveis/202612081915521177.jpg",
+        "https://www.marcusbeda.com.br/imagens/imoveis/202612081915523114.jpg",
+        "https://www.marcusbeda.com.br/imagens/imoveis/202612081915539514.jpg",
+        "https://www.marcusbeda.com.br/imagens/imoveis/202612081915536627.jpg",
+        "https://www.marcusbeda.com.br/imagens/imoveis/202612081915533499.jpg",
+        "https://www.marcusbeda.com.br/imagens/imoveis/202612081915532625.jpg"
+      ],
+      "imagem_principal": "https://www.marcusbeda.com.br/imagens/imoveis/202612081915499458.jpg",
+      "link": "https://www.marcusbeda.com.br/imovel/4422750/casa-3-dormitorios-venda-goiania-go-santo-hilario",
+      "whatsapp": "https://wa.me/5562981162705?text=Tenho%20interesse%20no%20im%C3%B3vel%2047i-Casa%20Santo%20Hil%C3%A1rio_1%3A%20https%3A//www.marcusbeda.com.br/imovel/4422750/casa-3-dormitorios-venda-goiania-go-santo-hilario"
     }
   ]
 }
