@@ -5,7 +5,7 @@
 								<Email>contato@imobibrasil.com.br</Email>
 								<ContactName>ImobiBrasil</ContactName>
 								<Telephone>(18) 3222-0557</Telephone>
-								<PublishDate>2026-12-12T11:22:00</PublishDate>
+								<PublishDate>2026-12-13T11:22:00</PublishDate>
 								<Logo>https://www.imobibrasil.com.br/imagens/logo_imobibrasil.png</Logo>
 							  </Header>
 
@@ -137,7 +137,7 @@
 
 <Location displayAddress="All">
 	<Country abbreviation="BR">Brasil</Country>
-	<Address>Rua Vieira Cunha</Address><StreetNumber>1</StreetNumber><Complement>Casa</Complement><PostalCode>74780560</PostalCode><State abbreviation="GO">Goiás</State><City>Goiânia</City><Neighborhood><![CDATA[Parque das Amendoeiras]]></Neighborhood>
+	<Address>Rua Vieira Cunha</Address><StreetNumber>1</StreetNumber><Complement>Casa</Complement><Latitude>-16.65834000</Latitude><Longitude>-49.19002000</Longitude><PostalCode>74780560</PostalCode><State abbreviation="GO">Goiás</State><City>Goiânia</City><Neighborhood><![CDATA[Parque das Amendoeiras]]></Neighborhood>
 </Location>
 <Details>
 	<PropertyType>Residential / Home</PropertyType>
@@ -293,7 +293,7 @@
 
 <Location displayAddress="All">
 	<Country abbreviation="BR">Brasil</Country>
-	<Address>Rua Ilinóis</Address><StreetNumber>1</StreetNumber><Complement>Casa</Complement><PostalCode>74705240</PostalCode><State abbreviation="GO">Goiás</State><City>Goiânia</City><Neighborhood><![CDATA[Jardim Novo Mundo]]></Neighborhood>
+	<Address>Rua Ilinóis</Address><StreetNumber>1</StreetNumber><Complement>Casa</Complement><Latitude>-16.67596000</Latitude><Longitude>-49.21733000</Longitude><PostalCode>74705240</PostalCode><State abbreviation="GO">Goiás</State><City>Goiânia</City><Neighborhood><![CDATA[Jardim Novo Mundo]]></Neighborhood>
 </Location>
 <Details>
 	<PropertyType>Residential / Home</PropertyType>
@@ -332,7 +332,7 @@
 
 <Location displayAddress="All">
 	<Country abbreviation="BR">Brasil</Country>
-	<Address>Rua Uruguai</Address><StreetNumber>1</StreetNumber><Complement>Casa</Complement><PostalCode>74720280</PostalCode><State abbreviation="GO">Goiás</State><City>Goiânia</City><Neighborhood><![CDATA[Vila Maria Luiza]]></Neighborhood>
+	<Address>Rua Uruguai</Address><StreetNumber>1</StreetNumber><Complement>Casa</Complement><Latitude>-16.68828000</Latitude><Longitude>-49.22060000</Longitude><PostalCode>74720280</PostalCode><State abbreviation="GO">Goiás</State><City>Goiânia</City><Neighborhood><![CDATA[Vila Maria Luiza]]></Neighborhood>
 </Location>
 <Details>
 	<PropertyType>Residential / Home</PropertyType>
@@ -371,7 +371,7 @@
 
 <Location displayAddress="All">
 	<Country abbreviation="BR">Brasil</Country>
-	<Address>Rua H8</Address><StreetNumber>1</StreetNumber><Complement>Casa</Complement><PostalCode>74781175</PostalCode><State abbreviation="GO">Goiás</State><City>Goiânia</City><Neighborhood><![CDATA[Residencial Havaí]]></Neighborhood>
+	<Address>Rua H8</Address><StreetNumber>1</StreetNumber><Complement>Casa</Complement><Latitude>-16.65282000</Latitude><Longitude>-49.20408000</Longitude><PostalCode>74781175</PostalCode><State abbreviation="GO">Goiás</State><City>Goiânia</City><Neighborhood><![CDATA[Residencial Havaí]]></Neighborhood>
 </Location>
 <Details>
 	<PropertyType>Residential / Home</PropertyType>
@@ -410,12 +410,12 @@
 
 <Location displayAddress="All">
 	<Country abbreviation="BR">Brasil</Country>
-	<Address>Rua SR 31</Address><StreetNumber>1</StreetNumber><Complement>Casa</Complement><PostalCode>74785472</PostalCode><State abbreviation="GO">Goiás</State><City>Goiânia</City><Neighborhood><![CDATA[Setor Recanto das Minas Gerais]]></Neighborhood>
+	<Address>Rua SR 31</Address><StreetNumber>1</StreetNumber><Complement>Casa</Complement><Latitude>-16.64398</Latitude><Longitude>-49.18376</Longitude><PostalCode>74785472</PostalCode><State abbreviation="GO">Goiás</State><City>Goiânia</City><Neighborhood><![CDATA[Setor Recanto das Minas Gerais]]></Neighborhood>
 </Location>
 <Details>
 	<PropertyType>Residential / Home</PropertyType>
 	<UsageType>Residential</UsageType>
-	<Description><![CDATA[Descubra o encanto desta casa de 135 m², onde conforto e praticidade se unem em um espaço pensado para quem valoriza qualidade de vida. Ao entrar, você será recebido por um interior impecável, com piso em porcelanato que confere elegância e facilidade na manutenção, e um roda pé embutido que maximiza a sensação de amplitude em todos os ambientes. &lt;br&gt; &lt;br&gt; A residência dispõe de 3 dormitórios, sendo 1 suíte, proporcionando privacidade e tranquilidade para toda a família. Os 2 banheiros contam com acabamento moderno, garantindo conforto no dia a dia. A cozinha integrada à área gourmet abre caminho para momentos de convivência e celebrações, ideal para quem gosta de receber amigos e familiares em um ambiente sofisticado e funcional. &lt;br&gt; &lt;br&gt; A garagem ampla oferece espaço suficiente para dois veículos, protegendo seu automóvel das intempéries e facilitando o acesso à casa. Além disso, a localização estratégica, no endereço Array , coloca você próximo a uma variedade de comércios, escolas e opções de transporte, facilitando a rotina e ampliando as possibilidades de lazer e conveniência. &lt;br&gt; &lt;br&gt; Esta é a oportunidade de viver em um lar que alia design contemporâneo, praticidade e uma localização que favorece o seu estilo de vida. Não perca tempo: agende já sua visita e venha sentir na prática tudo o que esta casa tem a oferecer.]]></Description>
+	<Description><![CDATA[Descubra o encanto desta casa de 135 metros de lote e cerca de 100 metros construídos, onde conforto e praticidade se unem em um espaço pensado para quem valoriza qualidade de vida. Ao entrar, você será recebido por um interior impecável, com piso em porcelanato que confere elegância e facilidade na manutenção, e um roda pé embutido que maximiza a sensação de amplitude em todos os ambientes. &lt;br&gt; &lt;br&gt; A residência dispõe de 3 dormitórios, sendo 1 suíte, proporcionando privacidade e tranquilidade para toda a família. Os 2 banheiros contam com acabamento moderno, garantindo conforto no dia a dia. A cozinha integrada à área gourmet abre caminho para momentos de convivência e celebrações, ideal para quem gosta de receber amigos e familiares em um ambiente sofisticado e funcional. &lt;br&gt; &lt;br&gt; A garagem ampla oferece espaço suficiente para dois veículos, protegendo seu automóvel das intempéries e facilitando o acesso à casa. Além disso, a localização estratégica, no endereço Array , coloca você próximo a uma variedade de comércios, escolas e opções de transporte, facilitando a rotina e ampliando as possibilidades de lazer e conveniência. &lt;br&gt; &lt;br&gt; Esta é a oportunidade de viver em um lar que alia design contemporâneo, praticidade e uma localização que favorece o seu estilo de vida. Não perca tempo: agende já sua visita e venha sentir na prática tudo o que esta casa tem a oferecer.]]></Description>
 	<Features><Feature>Maid's Quarters</Feature><Feature>Kitchen</Feature><Feature>Close to schools</Feature></Features>
 	<ListPrice currency="BRL">380000</ListPrice><PropertyAdministrationFee currency="BRL" period="Monthly">0</PropertyAdministrationFee>
 	
