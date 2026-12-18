@@ -5,7 +5,7 @@
 								<Email>contato@imobibrasil.com.br</Email>
 								<ContactName>ImobiBrasil</ContactName>
 								<Telephone>(18) 3222-0557</Telephone>
-								<PublishDate>2026-12-17T22:21:00</PublishDate>
+								<PublishDate>2026-12-18T11:22:00</PublishDate>
 								<Logo>https://www.imobibrasil.com.br/imagens/logo_imobibrasil.png</Logo>
 							  </Header>
 
@@ -776,7 +776,7 @@
 	<Bathrooms>3</Bathrooms>
 	<Suites>1</Suites>
 	
-	<YearlyTax>6.00</YearlyTax><Iptu currency="BRL" period="Yearly">6.00</Iptu>
+	<YearlyTax>600.00</YearlyTax><Iptu currency="BRL" period="Yearly">600.00</Iptu>
 	<Garage type="Garage">2</Garage>
     
 </Details>
