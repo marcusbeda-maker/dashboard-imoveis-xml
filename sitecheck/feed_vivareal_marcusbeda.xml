@@ -5,7 +5,7 @@
 								<Email>contato@imobibrasil.com.br</Email>
 								<ContactName>ImobiBrasil</ContactName>
 								<Telephone>(18) 3222-0557</Telephone>
-								<PublishDate>2026-12-27T11:21:00</PublishDate>
+								<PublishDate>2026-12-27T22:21:00</PublishDate>
 								<Logo>https://www.imobibrasil.com.br/imagens/logo_imobibrasil.png</Logo>
 							  </Header>
 
@@ -20,7 +20,7 @@
 
 <Location displayAddress="All">
 	<Country abbreviation="BR">Brasil</Country>
-	<Address>Rua Santa Maria</Address><StreetNumber>1</StreetNumber><Complement>Apartamento bloco Londres</Complement><Latitude>-16.71676000</Latitude><Longitude>-49.30546000</Longitude><PostalCode>74710220</PostalCode><State abbreviation="GO">Goiás</State><City>Goiânia</City><Neighborhood><![CDATA[Jardim Novo Mundo]]></Neighborhood>
+	<Address>Rua Santa Maria</Address><StreetNumber>1</StreetNumber><Complement>Apartamento bloco Londres</Complement><Latitude>-16.71676</Latitude><Longitude>-49.30546</Longitude><PostalCode>74710220</PostalCode><State abbreviation="GO">Goiás</State><City>Goiânia</City><Neighborhood><![CDATA[Jardim Novo Mundo]]></Neighborhood>
 </Location>
 <Details>
 	<PropertyType>Residential / Apartment</PropertyType>
@@ -2156,45 +2156,6 @@
 </Listing>
 
 <Listing>
-<ListingID>71i_1-4398032</ListingID>
-<Title><![CDATA[Apartamento 3 Quartos para Venda em Goiânia, Vila Viana, 3 dormitórios, 1 suíte, 1 banheiro, 1 vaga]]></Title>
-<TransactionType>For Sale</TransactionType>
-<DetailViewUrl>https://www.marcusbeda.com.br/imovel/4398032/apartamento-3-quartos-venda-goiania-go-vila-viana</DetailViewUrl>
-<PublicationType>STANDARD</PublicationType>
-
-
-<Location displayAddress="All">
-	<Country abbreviation="BR">Brasil</Country>
-	<Address>Rua 402</Address><StreetNumber>26</StreetNumber><Complement>Apartamento</Complement><Latitude>-16.67215000</Latitude><Longitude>-49.30667000</Longitude><PostalCode>74635170</PostalCode><State abbreviation="GO">Goiás</State><City>Goiânia</City><Neighborhood><![CDATA[Vila Viana]]></Neighborhood>
-</Location>
-<Details>
-	<PropertyType>Residential / Apartment</PropertyType>
-	<UsageType>Residential</UsageType>
-	<Description><![CDATA[Vendo apartamento no Portal do Cerrado, Setor Negrão de Lima. &lt;br&gt; - 63m2 &lt;br&gt; - 3 quartos sendo 1 suíte &lt;br&gt; - andar mediano &lt;br&gt; - nascente &lt;br&gt; - 1 vaga de garagem &lt;br&gt; - Condomínio 500,00 &lt;br&gt; - Valor R$ 420.000,00 &lt;br&gt; - área de lazer: Piscina, Playground, Brinquedoteca, Salão de jogos, Salão de Festas, Churrasqueira, Fitness, Quadra. &lt;br&gt; &lt;br&gt; Marcus Beda &lt;br&gt; Corretor de Imóveis &lt;br&gt; Creci 23.152 &lt;br&gt; www.marcusbedacorretor.com]]></Description>
-	<Features><Feature>Maid's Quarters</Feature><Feature>Fenced Yard</Feature><Feature>Kitchen</Feature><Feature>Close to shopping centers</Feature><Feature>Close to schools</Feature></Features>
-	<ListPrice currency="BRL">420000</ListPrice><PropertyAdministrationFee currency="BRL" period="Monthly">500.00</PropertyAdministrationFee>
-	
-	<LotArea unit="square metres">63</LotArea>
-	<LivingArea unit="square metres">63</LivingArea>
-	<Bedrooms>3</Bedrooms>
-	<Bathrooms>1</Bathrooms>
-	<Suites>1</Suites>
-	
-	<YearlyTax>500.00</YearlyTax><Iptu currency="BRL" period="Yearly">500.00</Iptu>
-	<Garage type="Garage">1</Garage>
-    
-</Details>
-<Media><Item medium="image" caption="202611100959565634.png" primary="true">https://www.marcusbeda.com.br/imagens/imoveis/202611100959565634.png</Item><Item medium="image" caption="202611101000003157.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202611101000003157.png</Item><Item medium="image" caption="202611101000082968.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202611101000082968.png</Item><Item medium="image" caption="202611101000116847.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202611101000116847.png</Item><Item medium="image" caption="202611101000177944.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202611101000177944.png</Item><Item medium="image" caption="202611101000236024.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202611101000236024.png</Item><Item medium="image" caption="202611101000348083.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202611101000348083.png</Item><Item medium="image" caption="202611101000444006.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202611101000444006.png</Item><Item medium="image" caption="202611101000556167.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202611101000556167.png</Item><Item medium="image" caption="202611101001065969.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202611101001065969.png</Item><Item medium="image" caption="202611101001153652.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202611101001153652.png</Item><Item medium="image" caption="20261110100128207.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/20261110100128207.png</Item><Item medium="image" caption="202611101001384061.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202611101001384061.png</Item><Item medium="image" caption="202611101001491019.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202611101001491019.png</Item><Item medium="image" caption="202611101002008358.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202611101002008358.png</Item><Item medium="image" caption="202611101002051200.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202611101002051200.png</Item></Media>
-<ContactInfo>
-	<Name><![CDATA[MARCUS BEDA]]></Name>
-	<OfficeName><![CDATA[MARCUS BEDA]]></OfficeName>
-	<Email>marcusbeda@gmail.com</Email>
-	<Telephone>(62) 98116-2705</Telephone>
-	<Website>https://www.marcusbeda.com.br</Website>
-</ContactInfo>
-</Listing>
-
-<Listing>
 <ListingID>72i_1-4400103</ListingID>
 <Title><![CDATA[Casa 3 dormitórios para Venda em Goiânia, Residencial Vale do Araguaia, 3 dormitórios, 1 suíte, 2 banheiros, 2 vagas]]></Title>
 <TransactionType>For Sale</TransactionType>
@@ -2589,18 +2550,18 @@
 <Title><![CDATA[Apartamento 3 Quartos para Venda em Goiânia, Jardim Goiás, 3 dormitórios, 1 suíte, 3 banheiros, 3 vagas]]></Title>
 <TransactionType>For Sale</TransactionType>
 <DetailViewUrl>https://www.marcusbeda.com.br/imovel/4437365/apartamento-3-quartos-venda-goiania-go-jardim-goias</DetailViewUrl>
-<PublicationType>STANDARD</PublicationType>
+<PublicationType>SUPER_PREMIUM</PublicationType>
 
 
 <Location displayAddress="All">
 	<Country abbreviation="BR">Brasil</Country>
-	<Address>Rua 14</Address><StreetNumber>601</StreetNumber><Complement>Predio</Complement><Latitude>-16.65257000</Latitude><Longitude>-49.26772000</Longitude><PostalCode>74810180</PostalCode><State abbreviation="GO">Goiás</State><City>Goiânia</City><Neighborhood><![CDATA[Jardim Goiás]]></Neighborhood>
+	<Address>Rua 14</Address><StreetNumber>601</StreetNumber><Complement>Predio</Complement><Latitude>-16.65257</Latitude><Longitude>-49.26772</Longitude><PostalCode>74810180</PostalCode><State abbreviation="GO">Goiás</State><City>Goiânia</City><Neighborhood><![CDATA[Jardim Goiás]]></Neighborhood>
 </Location>
 <Details>
 	<PropertyType>Residential / Apartment</PropertyType>
 	<UsageType>Residential</UsageType>
 	<Description><![CDATA[Apartamento de 3 quartos à venda no Jardim Goiás Goiânia 92 m² &lt;br&gt; Valor de venda: R$ 870.000,00 &lt;br&gt; Apartamento nascente de 92 m², localizado no Jardim Goiás, a aproximadamente 200 metros do Shopping Flamboyant e do Parque Flamboyant. Conta com móveis planejados e vista voltada para o Carrefour e a BR-153. &lt;br&gt; Características do imóvel: &lt;br&gt; 3 quartos, sendo 1 suíte; &lt;br&gt; 2 vagas de garagem; &lt;br&gt; Sala e varanda; &lt;br&gt; Cozinha; &lt;br&gt; Banheiro social e banheiro de apoio; &lt;br&gt; Área de serviço; &lt;br&gt; Laje técnica; &lt;br&gt; Móveis planejados. &lt;br&gt; &lt;br&gt; Lazer, conforto e segurança: &lt;br&gt; Piscina aquecida e piscina infantil; &lt;br&gt; Academia; &lt;br&gt; Salão de festas; &lt;br&gt; Espaço kids; &lt;br&gt; Churrasqueira; &lt;br&gt; Monitoramento e portaria 24 horas; &lt;br&gt; 4 elevadores sociais e 1 elevador de serviço. &lt;br&gt; &lt;br&gt; Uma excelente opção para quem busca conforto, lazer e praticidade no Jardim Goiás. &lt;br&gt; CEP: 74810-180 &lt;br&gt; Referência: 80i &lt;br&gt; Agende sua visita! &lt;br&gt; Marcus Béda Corretor de Imóveis &lt;br&gt; CRECI-GO 23.152 &lt;br&gt; Telefone: (62) 4151-5271 &lt;br&gt; www.marcusbedacorretor.com &lt;br&gt; &lt;br&gt; &lt;br&gt; &lt;br&gt; Pontos Fortes: Localização ao lado do shopping flamboyant, parque flamboyant, Carrefour, Sam#39;s, atacadão.]]></Description>
-	
+	<Features><Feature>Electronic Gate</Feature><Feature>Maid's Quarters</Feature><Feature>Copa</Feature><Feature>Kitchen</Feature><Feature>Close to shopping centers</Feature><Feature>Close to schools</Feature></Features>
 	<ListPrice currency="BRL">870000</ListPrice><PropertyAdministrationFee currency="BRL" period="Monthly">900.00</PropertyAdministrationFee>
 	
 	<LotArea unit="square metres"></LotArea>
@@ -2633,13 +2594,13 @@
 
 <Location displayAddress="All">
 	<Country abbreviation="BR">Brasil</Country>
-	<Address>Rua Dom João Alves Santos</Address><StreetNumber>1</StreetNumber><Complement>Subsobrado</Complement><Latitude>-16.65127000</Latitude><Longitude>-49.19014000</Longitude><PostalCode>74780035</PostalCode><State abbreviation="GO">Goiás</State><City>Goiânia</City><Neighborhood><![CDATA[Santo Hilário]]></Neighborhood>
+	<Address>Rua Dom João Alves Santos</Address><StreetNumber>1</StreetNumber><Complement>Subsobrado</Complement><Latitude>-16.65127</Latitude><Longitude>-49.19014</Longitude><PostalCode>74780035</PostalCode><State abbreviation="GO">Goiás</State><City>Goiânia</City><Neighborhood><![CDATA[Santo Hilário]]></Neighborhood>
 </Location>
 <Details>
 	<PropertyType>Residential / Sobrado</PropertyType>
 	<UsageType>Residential</UsageType>
 	<Description><![CDATA[Sub-sobrado de 3 quartos à venda no Santo Hilário Goiânia 180 m² &lt;br&gt; Valor de venda: R$ 700.000,00 &lt;br&gt; Excelente sub-sobrado novo, nunca habitado, localizado no Santo Hilário, na divisa com o Parque Amendoeiras e o Recanto das Minas Gerais, em Goiânia. &lt;br&gt; O imóvel oferece ambientes amplos e integrados, com uma varanda que proporciona uma linda vista panorâmica de Goiânia. No térreo, dispõe de garagem, escritório, lavabo e área gourmet com churrasqueira e pia com bancada. &lt;br&gt; Características do imóvel: &lt;br&gt; 3 quartos, sendo 1 suíte; &lt;br&gt; Sala ampla integrada à cozinha; &lt;br&gt; Varanda com vista panorâmica; &lt;br&gt; Banheiro social; &lt;br&gt; Hall de circulação; &lt;br&gt; Área de serviço; &lt;br&gt; Garagem no térreo; &lt;br&gt; Escritório; &lt;br&gt; Lavabo; &lt;br&gt; Área gourmet com churrasqueira e pia com bancada; &lt;br&gt; Área construída: 180 m²; &lt;br&gt; Área do terreno: 180 m². &lt;br&gt; &lt;br&gt; Uma excelente oportunidade para quem busca conforto, espaço e qualidade de vida. &lt;br&gt; Imóvel novo, nunca habitado. &lt;br&gt; Aceita financiamento bancário. &lt;br&gt; CEP: 74780-035 &lt;br&gt; Referência: 81i &lt;br&gt; Agende sua visita! &lt;br&gt; Marcus Béda Corretor de Imóveis &lt;br&gt; CRECI-GO 23.152 &lt;br&gt; Telefone: (62) 4151-5271 &lt;br&gt; www.marcusbedacorretor.com &lt;br&gt; &lt;br&gt; ]]></Description>
-	
+	<Features><Feature>Electronic Gate</Feature><Feature>Maid's Quarters</Feature><Feature>Kitchen</Feature><Feature>Close to schools</Feature></Features>
 	<ListPrice currency="BRL">700000</ListPrice>
 	
 	<LotArea unit="square metres">180</LotArea>
@@ -2653,6 +2614,84 @@
     
 </Details>
 <Media><Item medium="image" caption="202612271035142431.png" primary="true">https://www.marcusbeda.com.br/imagens/imoveis/202612271035142431.png</Item><Item medium="image" caption="202612271035177467.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271035177467.png</Item><Item medium="image" caption="202612271035204394.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271035204394.png</Item><Item medium="image" caption="202612271035237604.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271035237604.png</Item><Item medium="image" caption="202612271035298492.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271035298492.png</Item><Item medium="image" caption="202612271035324156.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271035324156.png</Item><Item medium="image" caption="202612271035365408.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271035365408.png</Item><Item medium="image" caption="20261227103540762.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/20261227103540762.png</Item><Item medium="image" caption="202612271035446923.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271035446923.png</Item><Item medium="image" caption="202612271035477675.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271035477675.png</Item><Item medium="image" caption="20261227103550412.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/20261227103550412.png</Item><Item medium="image" caption="202612271035552825.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271035552825.png</Item><Item medium="image" caption="202612271035589105.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271035589105.png</Item><Item medium="image" caption="202612271036022736.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271036022736.png</Item><Item medium="image" caption="202612271036063791.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271036063791.png</Item><Item medium="image" caption="202612271036077839.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271036077839.png</Item><Item medium="image" caption="202612271036106227.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271036106227.png</Item><Item medium="image" caption="202612271036153140.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271036153140.png</Item><Item medium="image" caption="202612271036186663.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271036186663.png</Item><Item medium="image" caption="202612271036229001.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271036229001.png</Item><Item medium="image" caption="202612271036231104.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271036231104.png</Item><Item medium="image" caption="202612271036275447.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271036275447.png</Item><Item medium="image" caption="202612271036321537.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271036321537.png</Item></Media>
+<ContactInfo>
+	<Name><![CDATA[MARCUS BEDA]]></Name>
+	<OfficeName><![CDATA[MARCUS BEDA]]></OfficeName>
+	<Email>marcusbeda@gmail.com</Email>
+	<Telephone>(62) 98116-2705</Telephone>
+	<Website>https://www.marcusbeda.com.br</Website>
+</ContactInfo>
+</Listing>
+
+<Listing>
+<ListingID>82i-_1-4437373</ListingID>
+<Title><![CDATA[Casa 3 dormitórios para Venda em Aparecida de Goiânia, Jardim Boa Esperança, 3 dormitórios, 1 suíte, 2 banheiros, 2 vagas]]></Title>
+<TransactionType>For Sale</TransactionType>
+<DetailViewUrl>https://www.marcusbeda.com.br/imovel/4437373/casa-3-dormitorios-venda-aparecida-de-goiania-go-jardim-boa-esperanca</DetailViewUrl>
+<PublicationType>STANDARD</PublicationType>
+
+
+<Location displayAddress="All">
+	<Country abbreviation="BR">Brasil</Country>
+	<Address>Rua C 9</Address><StreetNumber>1</StreetNumber><Complement>Casa</Complement><Latitude>-16.80171000</Latitude><Longitude>-49.33026000</Longitude><PostalCode>74960060</PostalCode><State abbreviation="GO">Goiás</State><City>Aparecida de Goiânia</City><Neighborhood><![CDATA[Jardim Boa Esperança]]></Neighborhood>
+</Location>
+<Details>
+	<PropertyType>Residential / Home</PropertyType>
+	<UsageType>Residential</UsageType>
+	<Description><![CDATA[Casa de 3 quartos à venda no Jardim Boa Esperança Aparecida de Goiânia 105 m² &lt;br&gt; Valor de venda: R$ 395.000,00 &lt;br&gt; Excelente casa localizada no Jardim Boa Esperança, em Aparecida de Goiânia, próxima ao Fórum. &lt;br&gt; O imóvel conta com 105 m² de área construída em um terreno de 180 m², oferecendo conforto e praticidade para toda a família. &lt;br&gt; Características do imóvel: &lt;br&gt; 3 quartos, sendo 1 suíte; &lt;br&gt; Banheiro social interno; &lt;br&gt; Lavabo externo; &lt;br&gt; 105 m² de área construída; &lt;br&gt; 180 m² de terreno. &lt;br&gt; &lt;br&gt; Uma excelente oportunidade para quem busca adquirir seu imóvel em Aparecida de Goiânia. &lt;br&gt; Localização: Jardim Boa Esperança Aparecida de Goiânia GO. &lt;br&gt; CEP: 74960-060 &lt;br&gt; Referência: 82i &lt;br&gt; Agende sua visita! &lt;br&gt; Marcus Béda Corretor de Imóveis &lt;br&gt; CRECI-GO 23.152 &lt;br&gt; Telefone: (62) 4151-5271 &lt;br&gt; www.marcusbedacorretor.com &lt;br&gt; &lt;br&gt; ]]></Description>
+	<Features><Feature>Maid's Quarters</Feature><Feature>Kitchen</Feature><Feature>Close to schools</Feature></Features>
+	<ListPrice currency="BRL">395000</ListPrice><PropertyAdministrationFee currency="BRL" period="Monthly">0</PropertyAdministrationFee>
+	
+	<LotArea unit="square metres">180</LotArea>
+	<LivingArea unit="square metres">105</LivingArea>
+	<Bedrooms>3</Bedrooms>
+	<Bathrooms>2</Bathrooms>
+	<Suites>1</Suites>
+	
+	<YearlyTax>500.00</YearlyTax><Iptu currency="BRL" period="Yearly">500.00</Iptu>
+	<Garage type="Garage">2</Garage>
+    
+</Details>
+<Media><Item medium="image" caption="202612271130152170.png" primary="true">https://www.marcusbeda.com.br/imagens/imoveis/202612271130152170.png</Item><Item medium="image" caption="202612271130178298.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271130178298.png</Item><Item medium="image" caption="202612271130275450.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271130275450.png</Item><Item medium="image" caption="202612271130297495.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271130297495.png</Item><Item medium="image" caption="202612271130332343.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271130332343.png</Item><Item medium="image" caption="202612271130387390.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271130387390.png</Item><Item medium="image" caption="202612271130405745.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271130405745.png</Item><Item medium="image" caption="202612271130458234.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271130458234.png</Item><Item medium="image" caption="202612271130488836.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271130488836.png</Item><Item medium="image" caption="202612271130519682.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271130519682.png</Item><Item medium="image" caption="202612271130534272.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271130534272.png</Item><Item medium="image" caption="202612271130568394.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271130568394.png</Item><Item medium="image" caption="202612271131073867.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271131073867.png</Item><Item medium="image" caption="202612271131172168.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271131172168.png</Item><Item medium="image" caption="202612271131287770.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271131287770.png</Item><Item medium="image" caption="202612271131326425.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271131326425.png</Item><Item medium="image" caption="202612271131351919.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271131351919.png</Item></Media>
+<ContactInfo>
+	<Name><![CDATA[MARCUS BEDA]]></Name>
+	<OfficeName><![CDATA[MARCUS BEDA]]></OfficeName>
+	<Email>marcusbeda@gmail.com</Email>
+	<Telephone>(62) 98116-2705</Telephone>
+	<Website>https://www.marcusbeda.com.br</Website>
+</ContactInfo>
+</Listing>
+
+<Listing>
+<ListingID>83i_1-4437387</ListingID>
+<Title><![CDATA[Casa 3 dormitórios para Venda em Goiânia, Residencial São Leopoldo, 3 dormitórios, 1 suíte, 2 banheiros, 2 vagas]]></Title>
+<TransactionType>For Sale</TransactionType>
+<DetailViewUrl>https://www.marcusbeda.com.br/imovel/4437387/casa-3-dormitorios-venda-goiania-go-residencial-sao-leopoldo</DetailViewUrl>
+<PublicationType>STANDARD</PublicationType>
+
+
+<Location displayAddress="All">
+	<Country abbreviation="BR">Brasil</Country>
+	<Address>Rua RSL 7</Address><StreetNumber>3</StreetNumber><Complement>Casa 3</Complement><PostalCode>74780728</PostalCode><State abbreviation="GO">Goiás</State><City>Goiânia</City><Neighborhood><![CDATA[Residencial São Leopoldo]]></Neighborhood>
+</Location>
+<Details>
+	<PropertyType>Residential / Home</PropertyType>
+	<UsageType>Residential</UsageType>
+	<Description><![CDATA[Casa nova de 3 quartos à venda no São Leopoldo Goiânia 106 m² &lt;br&gt; Valor de venda: R$ 450.000,00 &lt;br&gt; Excelente casa nova, localizada no São Leopoldo, em Goiânia, próxima à Avenida Anápolis e de frente para a Vila Pedroso. &lt;br&gt; Com 106 m² de área construída em um terreno de 132 m², o imóvel oferece ambientes que proporcionam conforto e praticidade para toda a família, além de uma área gourmet para momentos de convivência. &lt;br&gt; Características do imóvel: &lt;br&gt; 3 quartos, sendo 1 suíte; &lt;br&gt; Sala; &lt;br&gt; Cozinha; &lt;br&gt; Área de serviço; &lt;br&gt; Área gourmet; &lt;br&gt; Hall; &lt;br&gt; Garagem; &lt;br&gt; Área construída: 106 m²; &lt;br&gt; Área do terreno: 132 m². &lt;br&gt; &lt;br&gt; Uma excelente oportunidade para quem busca uma casa nova e bem localizada em Goiânia. &lt;br&gt; Referência: 83i &lt;br&gt; Agende sua visita! &lt;br&gt; Marcus Béda Corretor de Imóveis &lt;br&gt; CRECI-GO 23.152 &lt;br&gt; Telefone: (62) 4151-5271 &lt;br&gt; www.marcusbedacorretor.com &lt;br&gt; &lt;br&gt; ]]></Description>
+	<Features><Feature>Maid's Quarters</Feature><Feature>Copa</Feature><Feature>Close to shopping centers</Feature></Features>
+	<ListPrice currency="BRL">450000</ListPrice><PropertyAdministrationFee currency="BRL" period="Monthly">0</PropertyAdministrationFee>
+	
+	<LotArea unit="square metres">140</LotArea>
+	<LivingArea unit="square metres">106</LivingArea>
+	<Bedrooms>3</Bedrooms>
+	<Bathrooms>2</Bathrooms>
+	<Suites>1</Suites>
+	
+	<YearlyTax>500.00</YearlyTax><Iptu currency="BRL" period="Yearly">500.00</Iptu>
+	<Garage type="Garage">2</Garage>
+    
+</Details>
+<Media><Item medium="image" caption="202612271306441700.png" primary="true">https://www.marcusbeda.com.br/imagens/imoveis/202612271306441700.png</Item><Item medium="image" caption="202612271306506516.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271306506516.png</Item><Item medium="image" caption="202612271306566785.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271306566785.png</Item><Item medium="image" caption="202612271307036621.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271307036621.png</Item><Item medium="image" caption="202612271307093561.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271307093561.png</Item><Item medium="image" caption="202612271307143025.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271307143025.png</Item><Item medium="image" caption="202612271307202846.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271307202846.png</Item><Item medium="image" caption="202612271307227646.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271307227646.png</Item><Item medium="image" caption="202612271307267002.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271307267002.png</Item><Item medium="image" caption="202612271307298843.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271307298843.png</Item><Item medium="image" caption="202612271307368302.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271307368302.png</Item><Item medium="image" caption="202612271307397127.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271307397127.png</Item></Media>
 <ContactInfo>
 	<Name><![CDATA[MARCUS BEDA]]></Name>
 	<OfficeName><![CDATA[MARCUS BEDA]]></OfficeName>
