@@ -5,7 +5,7 @@
 								<Email>contato@imobibrasil.com.br</Email>
 								<ContactName>ImobiBrasil</ContactName>
 								<Telephone>(18) 3222-0557</Telephone>
-								<PublishDate>2026-12-29T22:21:00</PublishDate>
+								<PublishDate>2026-12-30T11:21:00</PublishDate>
 								<Logo>https://www.imobibrasil.com.br/imagens/logo_imobibrasil.png</Logo>
 							  </Header>
 
@@ -2672,7 +2672,7 @@
 
 <Location displayAddress="All">
 	<Country abbreviation="BR">Brasil</Country>
-	<Address>Rua Papaterra</Address><StreetNumber>1</StreetNumber><Complement>Casa de esquina</Complement><PostalCode>75255855</PostalCode><State abbreviation="GO">Goiás</State><City>Senador Canedo</City><Neighborhood><![CDATA[Residencial Rio Araguaia]]></Neighborhood>
+	<Address>Rua Papaterra</Address><StreetNumber>1</StreetNumber><Complement>Casa de esquina</Complement><Latitude>-16.69474000</Latitude><Longitude>-49.10175000</Longitude><PostalCode>75255855</PostalCode><State abbreviation="GO">Goiás</State><City>Senador Canedo</City><Neighborhood><![CDATA[Residencial Rio Araguaia]]></Neighborhood>
 </Location>
 <Details>
 	<PropertyType>Residential / Home</PropertyType>
@@ -2711,7 +2711,7 @@
 
 <Location displayAddress="All">
 	<Country abbreviation="BR">Brasil</Country>
-	<Address>Rua RPB 9</Address><StreetNumber>Casa</StreetNumber><Complement>1</Complement><PostalCode>75257109</PostalCode><State abbreviation="GO">Goiás</State><City>Senador Canedo</City><Neighborhood><![CDATA[Residencial Parque dos Buritis]]></Neighborhood>
+	<Address>Rua RPB 9</Address><StreetNumber>Casa</StreetNumber><Complement>1</Complement><Latitude>-16.67956000</Latitude><Longitude>-49.13916000</Longitude><PostalCode>75257109</PostalCode><State abbreviation="GO">Goiás</State><City>Senador Canedo</City><Neighborhood><![CDATA[Residencial Parque dos Buritis]]></Neighborhood>
 </Location>
 <Details>
 	<PropertyType>Residential / Home</PropertyType>
