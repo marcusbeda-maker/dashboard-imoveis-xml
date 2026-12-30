@@ -5,7 +5,7 @@
 								<Email>contato@imobibrasil.com.br</Email>
 								<ContactName>ImobiBrasil</ContactName>
 								<Telephone>(18) 3222-0557</Telephone>
-								<PublishDate>2026-12-29T11:21:00</PublishDate>
+								<PublishDate>2026-12-29T22:21:00</PublishDate>
 								<Logo>https://www.imobibrasil.com.br/imagens/logo_imobibrasil.png</Logo>
 							  </Header>
 
@@ -2653,6 +2653,84 @@
     
 </Details>
 <Media><Item medium="image" caption="202612271306441700.png" primary="true">https://www.marcusbeda.com.br/imagens/imoveis/202612271306441700.png</Item><Item medium="image" caption="202612271306506516.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271306506516.png</Item><Item medium="image" caption="202612271306566785.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271306566785.png</Item><Item medium="image" caption="202612271307036621.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271307036621.png</Item><Item medium="image" caption="202612271307093561.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271307093561.png</Item><Item medium="image" caption="202612271307143025.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271307143025.png</Item><Item medium="image" caption="202612271307202846.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271307202846.png</Item><Item medium="image" caption="202612271307227646.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271307227646.png</Item><Item medium="image" caption="202612271307267002.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271307267002.png</Item><Item medium="image" caption="202612271307298843.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271307298843.png</Item><Item medium="image" caption="202612271307368302.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271307368302.png</Item><Item medium="image" caption="202612271307397127.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612271307397127.png</Item></Media>
+<ContactInfo>
+	<Name><![CDATA[MARCUS BEDA]]></Name>
+	<OfficeName><![CDATA[MARCUS BEDA]]></OfficeName>
+	<Email>marcusbeda@gmail.com</Email>
+	<Telephone>(62) 98116-2705</Telephone>
+	<Website>https://www.marcusbeda.com.br</Website>
+</ContactInfo>
+</Listing>
+
+<Listing>
+<ListingID>85i_1-4438665</ListingID>
+<Title><![CDATA[Casa 3 dormitórios para Venda em Senador Canedo, Residencial Rio Araguaia, 3 dormitórios, 1 suíte, 2 banheiros, 2 vagas]]></Title>
+<TransactionType>For Sale</TransactionType>
+<DetailViewUrl>https://www.marcusbeda.com.br/imovel/4438665/casa-3-dormitorios-venda-senador-canedo-go-residencial-rio-araguaia</DetailViewUrl>
+<PublicationType>STANDARD</PublicationType>
+
+
+<Location displayAddress="All">
+	<Country abbreviation="BR">Brasil</Country>
+	<Address>Rua Papaterra</Address><StreetNumber>1</StreetNumber><Complement>Casa de esquina</Complement><PostalCode>75255855</PostalCode><State abbreviation="GO">Goiás</State><City>Senador Canedo</City><Neighborhood><![CDATA[Residencial Rio Araguaia]]></Neighborhood>
+</Location>
+<Details>
+	<PropertyType>Residential / Home</PropertyType>
+	<UsageType>Residential</UsageType>
+	<Description><![CDATA[Casa de esquina com 3 quartos e piscina à venda no Residencial Rio Araguaia Senador Canedo 110 m² &lt;br&gt; Valor de venda: R$ 530.000,00 &lt;br&gt; Excelente casa de esquina localizada no Residencial Rio Araguaia, na divisa com o Parque Alvorada, em Senador Canedo GO. &lt;br&gt; Com 110 m² de área construída em um terreno de 160 m², o imóvel se destaca pelos ambientes amplos, sala com pé-direito duplo e área de lazer com piscina e cascata. &lt;br&gt; Características do imóvel: &lt;br&gt; 3 quartos, sendo 1 suíte ampla; &lt;br&gt; 3 banheiros; &lt;br&gt; Sala ampla com pé-direito duplo; &lt;br&gt; Cozinha com pia e ampla bancada; &lt;br&gt; Área de serviço com bom espaço para varal; &lt;br&gt; Garagem coberta para 3 carros; &lt;br&gt; Espaço gourmet com lavabo; &lt;br&gt; Piscina com cascata; &lt;br&gt; Jardim com espaço para ducha; &lt;br&gt; Área construída: 110 m²; &lt;br&gt; Área do terreno: 160 m². &lt;br&gt; &lt;br&gt; Uma excelente oportunidade para quem busca conforto, lazer e espaço para receber a família e os amigos. &lt;br&gt; CEP: 75255-855 &lt;br&gt; Referência: 85i &lt;br&gt; Agende sua visita! &lt;br&gt; Marcus Béda Corretor de Imóveis &lt;br&gt; CRECI-GO 23.152 &lt;br&gt; Telefone: (62) 4151-5271 &lt;br&gt; www.marcusbedacorretor.com &lt;br&gt; &lt;br&gt; ]]></Description>
+	<Features><Feature>Maid's Quarters</Feature><Feature>Copa</Feature><Feature>Kitchen</Feature><Feature>Close to schools</Feature></Features>
+	<ListPrice currency="BRL">530000</ListPrice>
+	
+	<LotArea unit="square metres">160</LotArea>
+	<LivingArea unit="square metres">110</LivingArea>
+	<Bedrooms>3</Bedrooms>
+	<Bathrooms>2</Bathrooms>
+	<Suites>1</Suites>
+	
+	<YearlyTax>500.00</YearlyTax><Iptu currency="BRL" period="Yearly">500.00</Iptu>
+	<Garage type="Garage">2</Garage>
+    
+</Details>
+<Media><Item medium="image" caption="202612291448196814.png" primary="true">https://www.marcusbeda.com.br/imagens/imoveis/202612291448196814.png</Item><Item medium="image" caption="202612291448223714.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612291448223714.png</Item><Item medium="image" caption="202612291448252350.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612291448252350.png</Item><Item medium="image" caption="202612291448274015.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612291448274015.png</Item><Item medium="image" caption="202612291448304445.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612291448304445.png</Item><Item medium="image" caption="202612291448347321.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612291448347321.png</Item><Item medium="image" caption="202612291448364601.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612291448364601.png</Item><Item medium="image" caption="202612291448386235.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612291448386235.png</Item><Item medium="image" caption="202612291448435776.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612291448435776.png</Item><Item medium="image" caption="202612291448461440.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612291448461440.png</Item><Item medium="image" caption="202612291448511796.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612291448511796.png</Item><Item medium="image" caption="202612291448567608.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612291448567608.png</Item><Item medium="image" caption="202612291449019760.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612291449019760.png</Item><Item medium="image" caption="202612291449059362.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612291449059362.png</Item><Item medium="image" caption="2026122914490958.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/2026122914490958.png</Item><Item medium="image" caption="202612291449144334.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612291449144334.png</Item><Item medium="image" caption="20261229144919518.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/20261229144919518.png</Item><Item medium="image" caption="20261229144924337.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/20261229144924337.png</Item><Item medium="image" caption="202612291449287515.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612291449287515.png</Item><Item medium="image" caption="202612291449337406.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612291449337406.png</Item><Item medium="image" caption="202612291449376684.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612291449376684.png</Item><Item medium="image" caption="202612291449418952.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612291449418952.png</Item><Item medium="image" caption="202612291449474407.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612291449474407.png</Item><Item medium="image" caption="202612291449516348.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612291449516348.png</Item><Item medium="image" caption="202612291449553597.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612291449553597.png</Item><Item medium="image" caption="202612291450008104.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612291450008104.png</Item><Item medium="image" caption="202612291450057286.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612291450057286.png</Item><Item medium="image" caption="202612291450094477.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612291450094477.png</Item><Item medium="image" caption="202612291450132225.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612291450132225.png</Item><Item medium="image" caption="202612291450182325.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612291450182325.png</Item><Item medium="image" caption="202612291450233986.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612291450233986.png</Item><Item medium="image" caption="202612291450272466.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612291450272466.png</Item><Item medium="image" caption="202612291450319094.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612291450319094.png</Item><Item medium="image" caption="202612291450371675.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612291450371675.png</Item><Item medium="image" caption="202612291450421466.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612291450421466.png</Item></Media>
+<ContactInfo>
+	<Name><![CDATA[MARCUS BEDA]]></Name>
+	<OfficeName><![CDATA[MARCUS BEDA]]></OfficeName>
+	<Email>marcusbeda@gmail.com</Email>
+	<Telephone>(62) 98116-2705</Telephone>
+	<Website>https://www.marcusbeda.com.br</Website>
+</ContactInfo>
+</Listing>
+
+<Listing>
+<ListingID>84i_1-4438710</ListingID>
+<Title><![CDATA[Casas 2 Quartos para Venda em Senador Canedo, Residencial Parque dos Buritis, 2 dormitórios, 1 suíte, 2 banheiros, 1 vaga]]></Title>
+<TransactionType>For Sale</TransactionType>
+<DetailViewUrl>https://www.marcusbeda.com.br/imovel/4438710/casas-2-quartos-venda-senador-canedo-go-residencial-parque-dos-buritis</DetailViewUrl>
+<PublicationType>STANDARD</PublicationType>
+
+
+<Location displayAddress="All">
+	<Country abbreviation="BR">Brasil</Country>
+	<Address>Rua RPB 9</Address><StreetNumber>Casa</StreetNumber><Complement>1</Complement><PostalCode>75257109</PostalCode><State abbreviation="GO">Goiás</State><City>Senador Canedo</City><Neighborhood><![CDATA[Residencial Parque dos Buritis]]></Neighborhood>
+</Location>
+<Details>
+	<PropertyType>Residential / Home</PropertyType>
+	<UsageType>Residential</UsageType>
+	<Description><![CDATA[Casa nova de 2 quartos com suíte à venda no Residencial Parques dos Buriti Senador Canedo 80 m² &lt;br&gt; Valor de venda: R$ 300.000,00 &lt;br&gt; Valor do laudo de avaliação informado: R$ 352.000,00 &lt;br&gt; Excelente casa nova localizada no Residencial Parques dos Buriti, em Senador Canedo GO. Com 80 m² de área construída em um terreno de 125 m², o imóvel oferece conforto e praticidade, além de uma área gourmet com pia e churrasqueira. &lt;br&gt; Características do imóvel: &lt;br&gt; 2 quartos, sendo 1 suíte; &lt;br&gt; Sala; &lt;br&gt; Cozinha; &lt;br&gt; Banheiro social; &lt;br&gt; Garagem; &lt;br&gt; Área de serviço coberta; &lt;br&gt; Área gourmet com pia e churrasqueira; &lt;br&gt; Área construída: 80 m²; &lt;br&gt; Área do terreno: 125 m². &lt;br&gt; &lt;br&gt; Imóvel já avaliado, com preço de venda abaixo do valor de avaliação informado. Proprietário aberto à negociação. &lt;br&gt; CEP: 75257-109 &lt;br&gt; Referência: 84i &lt;br&gt; Agende sua visita! &lt;br&gt; Marcus Béda Corretor de Imóveis &lt;br&gt; CRECI-GO 23.152 &lt;br&gt; Telefone: (62) 4151-5271 &lt;br&gt; www.marcusbedacorretor.com &lt;br&gt; &lt;br&gt; ]]></Description>
+	<Features><Feature>Maid's Quarters</Feature><Feature>Kitchen</Feature><Feature>Close to schools</Feature></Features>
+	<ListPrice currency="BRL">300000</ListPrice><PropertyAdministrationFee currency="BRL" period="Monthly">0</PropertyAdministrationFee>
+	
+	<LotArea unit="square metres">125</LotArea>
+	<LivingArea unit="square metres">80</LivingArea>
+	<Bedrooms>2</Bedrooms>
+	<Bathrooms>2</Bathrooms>
+	<Suites>1</Suites>
+	
+	<YearlyTax>400.00</YearlyTax><Iptu currency="BRL" period="Yearly">400.00</Iptu>
+	<Garage type="Garage">1</Garage>
+    
+</Details>
+<Media><Item medium="image" caption="202612291548175858.png" primary="true">https://www.marcusbeda.com.br/imagens/imoveis/202612291548175858.png</Item><Item medium="image" caption="202612291548223275.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612291548223275.png</Item><Item medium="image" caption="202612291548263265.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612291548263265.png</Item><Item medium="image" caption="202612291548296416.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612291548296416.png</Item><Item medium="image" caption="202612291548392450.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612291548392450.png</Item><Item medium="image" caption="202612291548424496.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612291548424496.png</Item><Item medium="image" caption="202612291548456406.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612291548456406.png</Item><Item medium="image" caption="20261229154854456.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/20261229154854456.png</Item><Item medium="image" caption="202612291548562014.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612291548562014.png</Item><Item medium="image" caption="202612291549054958.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612291549054958.png</Item><Item medium="image" caption="202612291549071681.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612291549071681.png</Item><Item medium="image" caption="202612291549101549.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612291549101549.png</Item><Item medium="image" caption="202612291549153338.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612291549153338.png</Item><Item medium="image" caption="202612291549224693.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612291549224693.png</Item><Item medium="image" caption="202612291549245919.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612291549245919.png</Item><Item medium="image" caption="202612291549293040.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612291549293040.png</Item><Item medium="image" caption="202612291549321394.png" primary="false">https://www.marcusbeda.com.br/imagens/imoveis/202612291549321394.png</Item></Media>
 <ContactInfo>
 	<Name><![CDATA[MARCUS BEDA]]></Name>
 	<OfficeName><![CDATA[MARCUS BEDA]]></OfficeName>
