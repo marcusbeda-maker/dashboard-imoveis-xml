@@ -4,6 +4,15 @@
   const D = window.DADOS, TODOS = D.itens, $ = s => document.querySelector(s), raiz = document.documentElement;
   const calmo = matchMedia('(prefers-reduced-motion:reduce)').matches, fino = matchMedia('(hover:hover) and (pointer:fine)').matches;
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
+  /* ---------- volta ao Artifacts e ao Manual: só para quem chega por lá; o navegador diz de onde veio, e fica lembrado no aparelho.
+     O endereço da página não muda, então um link mandado a cliente nunca leva isto. Os dois destinos pedem senha. ---------- */
+  const CASA = 'https://artifacts.marcusbedaimoveis.com', VOLTA = [['Manual', CASA + '/', 'livro'], ['Artifacts', CASA + '/artefatos/', 'grade']];
+  let deCasa = /^https:\/\/artifacts\.marcusbeda(imoveis|corretor)\.com\//.test(document.referrer);
+  try { if (deCasa) localStorage.setItem('dashboard-volta', '1'); else deCasa = localStorage.getItem('dashboard-volta') === '1'; } catch { /* sem guardar: vale só nesta visita */ }
+  if (deCasa) {
+    window.MENU_VIDRO?.itens.unshift(['Voltar', VOLTA]);
+    $('#volta').innerHTML = VOLTA.map(([n, u]) => `<a class="bt vidro" href="${u}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.500 6l-6 6 6 6"/></svg>${n}</a>`).join(''); $('#volta').hidden = false;
+  }
   const norma = s => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
   const reais = n => 'R$ ' + n.toLocaleString('pt-BR'), plural = (n, um, mais) => `${n} ${n === 1 ? um : mais}`;
   const svg = (d, c = '') => `<svg viewBox="0 0 24 24" aria-hidden="true"${c}><path d="${d}"/></svg>`;
