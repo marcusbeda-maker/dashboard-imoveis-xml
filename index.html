@@ -95,6 +95,12 @@ h1{font-size:clamp(30px,3.6vw,46px);line-height:1.05;font-weight:750;letter-spac
 .atalhos [aria-pressed=true]{background:var(--ouro);color:var(--sobre)}
 .limpar{text-decoration:underline;text-underline-offset:3px}
 
+.envia{display:grid;grid-template-columns:minmax(220px,1fr) minmax(300px,1.1fr);align-items:center;gap:6px 18px;margin:0 0 18px;padding:12px 12px 12px 20px;border-radius:24px;--va:.8;--vb:.76}
+.envia label b{display:block;font:700 18px/1.25 var(--d);letter-spacing:-.01em}.envia label span{font-size:14px;line-height:1.4;color:var(--mu)}
+.manda{display:flex;gap:8px}.manda input{flex:1;height:48px;padding:0 16px;border:0;border-radius:16px;background:rgb(var(--v1)/.6);box-shadow:inset 0 0 0 1px rgb(var(--ln)/.2);font-size:17px;font-weight:600;outline:0}.manda input:focus{box-shadow:0 0 0 2px var(--ouro)}.manda .bt{min-height:48px;cursor:pointer}
+#achados{grid-column:1/-1;margin:0;padding:0;list-style:none;font-size:15px;line-height:1.5}#achados:empty{display:none}#achados .nao{font-weight:600}
+@media (max-width:760px){.envia{grid-template-columns:1fr;gap:10px;padding:16px}}
+
 .cartoes{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:18px}
 .cartao{position:relative;display:flex;flex-direction:column;justify-content:flex-end;aspect-ratio:3/4.15;border-radius:28px;overflow:hidden;background:rgb(var(--v2));content-visibility:auto;contain-intrinsic-size:320px 440px;
   box-shadow:0 20px 44px -22px rgb(var(--sombra)/.75);transition:transform .45s var(--calma),box-shadow .45s}
@@ -173,7 +179,7 @@ body.com-ficha .filtros{display:none}body.com-ficha .filtros[data-aberto]{displa
   .palco{flex-direction:column;align-items:stretch;justify-content:flex-end;gap:10px;min-height:calc(100svh - 170px);padding:20px 12px 14px}
   .placa{width:100%;padding:17px 18px 16px;border-radius:26px}.placa .dados{margin-bottom:14px}.placa .bt{flex:1}
   .nitida img{object-position:50% 40%}.nitida img.empe{width:100%;-webkit-mask:none;mask:none}
-  .fila{order:-1;align-self:center;padding:6px;border-radius:20px;gap:6px;max-width:100%}.fila button{width:50px;height:58px;border-radius:14px}.fila [aria-pressed=true]{width:72px}
+  .fila{order:-1;align-self:center;padding:6px;border-radius:20px;gap:6px;max-width:100%}.fila button{width:46px;height:56px;border-radius:14px}.fila [aria-pressed=true]{width:66px}
   .cabeca{flex-wrap:nowrap}.modos{flex:none}.modos button{padding:0 11px;font-size:14px}
   .lista-toda{padding:8px 12px 40px}.atalhos{margin-inline:-12px;padding-inline:12px}
   .cartao{aspect-ratio:auto;height:min(132vw,520px)}
@@ -217,6 +223,11 @@ body.com-ficha .filtros{display:none}body.com-ficha .filtros[data-aberto]{displa
     <div class="atalhos" id="atalhos" role="group" aria-label="Atalhos">
       <button type="button" data-max="350000">Até 350 mil</button><button type="button" data-max="500000">Até 500 mil</button><button type="button" data-max="750000">Até 750 mil</button><button type="button" data-term="jardim novo mundo">Novo Mundo</button><button type="button" data-term="recanto das minas gerais">Recanto</button><button type="button" data-term="condomínio">Condomínio</button><button type="button" data-selo="Oportunidade">Oportunidades</button><button type="button" data-selo="Alto padrão">Alto padrão</button><button type="button" class="limpar" data-clear="1">Limpar</button>
     </div>
+    <form class="envia vidro" id="envia" autocomplete="off" data-luz>
+      <label for="codigos"><b>Enviar pelo código</b><span>Um ou mais, como 25i, 44i. Abre o WhatsApp com a mensagem pronta.</span></label>
+      <div class="manda"><input id="codigos" type="text" enterkeyhint="send" autocapitalize="off" autocorrect="off" spellcheck="false" maxlength="120" placeholder="Código do imóvel" aria-describedby="achados"><a class="bt zap" id="manda" role="button" tabindex="0" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.500 19.500l1.200-3.700A8 8 0 1 1 9 18.600zM9 9.200c0 3 2.800 5.800 5.800 5.800l1.100-1.600-2-1.100-.9.800c-.9-.4-1.700-1.200-2.100-2.100l.8-.9-1.100-2z"/></svg><span>Enviar</span></a></div>
+      <ul id="achados" role="status" aria-live="polite"></ul>
+    </form>
     <div class="cartoes" id="cartoes"></div>
     <div class="vazio vidro" id="vazio" hidden><p>Nenhum imóvel encontrado.</p><button type="button" class="bt" data-clear="1">Limpar a busca</button></div>
   </section>
@@ -234,6 +245,7 @@ window.MENU_VIDRO = {marca: 'EMCAZA', nome: 'Imóveis', lembrar: 'dashboard-imov
   ['Mostrar', [['Todos os imóveis', null, 'grade'], ['Casas', null, 'casa'], ['Em condomínio', null, 'chave'], ['Sobrados', null, 'camadas'], ['Apartamentos', null, 'predio'], ['Lotes', null, 'lateral']]],
   ['Até quanto', [['Até 350 mil', null, 'recibo'], ['Até 500 mil', null, 'recibo'], ['Até 750 mil', null, 'recibo']]],
   ['Onde', [['Novo Mundo', null, 'ponto'], ['Recanto', null, 'ponto']]],
+  ['WhatsApp', [['Enviar pelo código', null, 'celular']]],
   ['Selos', [['Oportunidades', null, 'medidor'], ['Alto padrão', null, 'orbita']]]]};
 </script>
 <script src="dados.js"></script>

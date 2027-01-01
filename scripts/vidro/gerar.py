@@ -3,7 +3,7 @@
    python3 gerar.py feed.xml PASTA               página para publicar, com as fotos do site
    python3 gerar.py feed.xml PASTA --previa f    prévia, com as fotos já reduzidas em PASTA/f (CODIGO-N.webp e medidas.json)
 Só biblioteca padrão. Nada do que é interno vai para a página: ver limpa()."""
-import datetime, html, json, pathlib, re, shutil, sys, unicodedata, xml.etree.ElementTree as ET
+import datetime, html, json, pathlib, re, shutil, struct, sys, urllib.request, xml.etree.ElementTree as ET
 AQUI = pathlib.Path(__file__).resolve().parent
 FONE = '5562981162705'
 NS = {'v': 'http://www.vivareal.com/schemas/1.0/VRSync'}
@@ -71,6 +71,40 @@ def le(caminho, previa=None):
     if rep: avisos.append(f'código repetido: {rep}')
     return itens, avisos
 
+def medida(url):
+    """Largura e altura de uma foto JPEG, PNG ou WebP, lendo só o começo do arquivo; (0, 0) se não der."""
+    try:
+        b = urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0', 'Range': 'bytes=0-262143'}), timeout=15).read(262144)
+        if b[:8] == b'\x89PNG\r\n\x1a\n': return struct.unpack('>II', b[16:24])
+        if b[:4] == b'RIFF' and b[12:16] == b'VP8X': return 1 + int.from_bytes(b[24:27], 'little'), 1 + int.from_bytes(b[27:30], 'little')
+        if b[:4] == b'RIFF' and b[12:16] == b'VP8 ': return tuple(x & 0x3fff for x in struct.unpack('<HH', b[26:30]))
+        if b[:2] == b'\xff\xd8':
+            p = 2
+            while p < len(b) - 9:
+                if b[p] != 0xff: p += 1; continue
+                m = b[p + 1]
+                if m == 0xff: p += 1; continue
+                if 0xc0 <= m <= 0xcf and m not in (0xc4, 0xc8, 0xcc):
+                    a, l = struct.unpack('>HH', b[p + 5:p + 9]); return l, a
+                p += 2 + struct.unpack('>H', b[p + 2:p + 4])[0]
+    except Exception: pass
+    return 0, 0
+
+def destaques(itens, quantos=6):
+    """Os mais caros que têm foto boa para a tela grande, do maior para o menor preço: [[código, número da foto], ...]."""
+    escolha, saida, vistos = json.loads((AQUI / 'destaques.json').read_text(encoding='utf-8')), [], 0
+    for i in sorted(itens, key=lambda i: -i['p']):
+        if len(saida) == quantos: break
+        nomes, alvo = [u.split('?')[0].rsplit('/', 1)[-1] for u in i['f']], escolha.get(i['c'], '')
+        if alvo is None: continue
+        if alvo in nomes: saida.append([i['c'], nomes.index(alvo)]); continue
+        if vistos == 12: break
+        vistos += 1
+        for n, u in enumerate(i['f'][:8]):
+            l, a = medida(u)
+            if l >= 1200 and l >= a * 1.2: saida.append([i['c'], n]); break
+    return saida
+
 def main():
     a = [x for x in sys.argv[1:] if not x.startswith('--')]; previa = '--previa' in sys.argv
     feed, saida = pathlib.Path(a[0]), pathlib.Path(a[1]); base = (a[2] + '/') if previa else ''
@@ -78,7 +112,7 @@ def main():
     itens, avisos = le(feed, medidas)
     if len(itens) < 10: sys.exit(f'só {len(itens)} imóveis no feed: não publico')
     agora = datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=3)
-    dados = dict(base=base, em=agora.strftime('%d/%m/%Y às %Hh%M'), fone=FONE, previa=previa, itens=itens)
+    dados = dict(base=base, em=agora.strftime('%d/%m/%Y às %Hh%M'), fone=FONE, previa=previa, destaque=[] if previa else destaques(itens), itens=itens)
     saida.mkdir(parents=True, exist_ok=True)
     (saida / 'dados.js').write_text('window.DADOS = ' + json.dumps(dados, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/').replace('"c":', '\n"c":').replace('{\n', '\n{') + ';\n', encoding='utf-8')
     pag = (AQUI / 'pagina.html').read_text(encoding='utf-8')
@@ -91,5 +125,6 @@ def main():
             'icons': [{'src': 'assets/logo-emcaza.jpg', 'sizes': '800x800', 'type': 'image/jpeg', 'purpose': 'any'}]}, ensure_ascii=False, indent=2), encoding='utf-8')
         (saida / 'sw.js').write_text("self.addEventListener('install',e=>self.skipWaiting());self.addEventListener('fetch',e=>{});", encoding='utf-8')
         shutil.copy(AQUI / 'vercel.json', saida / 'vercel.json')
+    print('destaque:', ', '.join(c for c, _ in dados['destaque']))
     print(len(itens), 'imóveis'); print('\n'.join(avisos))
 if __name__ == '__main__': main()

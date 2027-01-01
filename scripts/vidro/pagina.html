@@ -40,6 +40,11 @@
     <div class="atalhos" id="atalhos" role="group" aria-label="Atalhos">
       <button type="button" data-max="350000">Até 350 mil</button><button type="button" data-max="500000">Até 500 mil</button><button type="button" data-max="750000">Até 750 mil</button><button type="button" data-term="jardim novo mundo">Novo Mundo</button><button type="button" data-term="recanto das minas gerais">Recanto</button><button type="button" data-term="condomínio">Condomínio</button><button type="button" data-selo="Oportunidade">Oportunidades</button><button type="button" data-selo="Alto padrão">Alto padrão</button><button type="button" class="limpar" data-clear="1">Limpar</button>
     </div>
+    <form class="envia vidro" id="envia" autocomplete="off" data-luz>
+      <label for="codigos"><b>Enviar pelo código</b><span>Um ou mais, como 25i, 44i. Abre o WhatsApp com a mensagem pronta.</span></label>
+      <div class="manda"><input id="codigos" type="text" enterkeyhint="send" autocapitalize="off" autocorrect="off" spellcheck="false" maxlength="120" placeholder="Código do imóvel" aria-describedby="achados"><a class="bt zap" id="manda" role="button" tabindex="0" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.500 19.500l1.200-3.700A8 8 0 1 1 9 18.600zM9 9.200c0 3 2.800 5.800 5.800 5.800l1.100-1.600-2-1.100-.9.800c-.9-.4-1.700-1.200-2.100-2.100l.8-.9-1.100-2z"/></svg><span>Enviar</span></a></div>
+      <ul id="achados" role="status" aria-live="polite"></ul>
+    </form>
     <div class="cartoes" id="cartoes"></div>
     <div class="vazio vidro" id="vazio" hidden><p>Nenhum imóvel encontrado.</p><button type="button" class="bt" data-clear="1">Limpar a busca</button></div>
   </section>
@@ -57,6 +62,7 @@ window.MENU_VIDRO = {marca: 'EMCAZA', nome: 'Imóveis', lembrar: 'dashboard-imov
   ['Mostrar', [['Todos os imóveis', null, 'grade'], ['Casas', null, 'casa'], ['Em condomínio', null, 'chave'], ['Sobrados', null, 'camadas'], ['Apartamentos', null, 'predio'], ['Lotes', null, 'lateral']]],
   ['Até quanto', [['Até 350 mil', null, 'recibo'], ['Até 500 mil', null, 'recibo'], ['Até 750 mil', null, 'recibo']]],
   ['Onde', [['Novo Mundo', null, 'ponto'], ['Recanto', null, 'ponto']]],
+  ['WhatsApp', [['Enviar pelo código', null, 'celular']]],
   ['Selos', [['Oportunidades', null, 'medidor'], ['Alto padrão', null, 'orbita']]]]};
 </script>
 <script src="dados.js"></script>

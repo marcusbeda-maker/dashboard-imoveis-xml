@@ -95,7 +95,7 @@ ${i.f.length > 1 ? `<div class="pontos">${i.f.slice(0, 5).map((_, k) => `<i${k ?
     for (const b of lista.querySelectorAll('.item')) { const f = MENU[b.textContent]; if (f && igual(f)) { alvo = b; b.setAttribute('aria-current', 'page'); } else b.removeAttribute('aria-current'); }
     const gota = lista.querySelector('.gota'); gota.toggleAttribute('data-vista', !!alvo); if (alvo) gota.style.transform = `translateY(${alvo.offsetTop}px)`;
   }
-  window.escolheMenu = n => { Object.assign(E, VAZIO, MENU[n]); aplica(true); };
+  window.escolheMenu = n => { if (n === 'Enviar pelo código') return vaiEnviar(); Object.assign(E, VAZIO, MENU[n]); aplica(true); };
   const numero = s => +s.replace(/\D/g, '') || 0;
   for (const k in campo) campo[k].addEventListener('input', () => { E[k] = k === 'valor' ? numero(campo[k].value) : campo[k].value; aplica(k !== 'ordem'); });
   campo.valor.addEventListener('blur', () => aplica());
@@ -111,11 +111,29 @@ ${i.f.length > 1 ? `<div class="pontos">${i.f.slice(0, 5).map((_, k) => `<i${k ?
     aplica();
   });
 
+  /* ---------- enviar pelo código: abre o WhatsApp com a mensagem pronta; quem envia é a pessoa ---------- */
+  const codigos = $('#codigos'), manda = $('#manda'), achados = $('#achados'), MAX = 10;
+  const resumo = i => `${i.nome}\nCódigo: ${i.c}\n${reais(i.p)}\n${[i.ci, ...i.medidas.map(([n, um, mais]) => plural(n, um, mais)), i.area ? i.area.toLocaleString('pt-BR') + ' m²' : ''].filter(Boolean).join(' · ')}\n${i.u}`;
+  function leCodigos() {
+    const pedidos = [...new Set((codigos.value.toLowerCase().match(/\d+/g) || []).map(n => String(+n)))], ok = [], nao = [];
+    for (const n of pedidos) { const i = TODOS.find(x => x.c === n + 'i' || x.c === n || x.id === n); i ? ok.includes(i) || ok.push(i) : nao.push(n.length < 4 ? n + 'i' : n); }
+    const vao = ok.slice(0, MAX);
+    achados.innerHTML = vao.map(i => `<li><b>${esc(i.c)}</b> ${esc(i.nome)}, ${reais(i.p)}</li>`).join('') + (nao.length ? `<li class="nao">Não achei ${esc(nao.join(', '))}. Confira o código no cartão do imóvel.</li>` : '') + (ok.length > MAX ? `<li class="nao">Vão os ${MAX} primeiros. Envie os outros depois.</li>` : '');
+    if (vao.length) manda.href = `https://wa.me/${D.fone}?text=` + encodeURIComponent((vao.length === 1 ? 'Olá! Este é o imóvel que escolhi no site:' : 'Olá! Estes são os imóveis que escolhi no site:') + '\n\n' + vao.map(resumo).join('\n\n')); else manda.removeAttribute('href');
+    manda.setAttribute('aria-disabled', String(!vao.length)); manda.lastElementChild.textContent = vao.length > 1 ? `Enviar ${vao.length}` : 'Enviar';
+    return vao.length;
+  }
+  const faltou = () => { if (!codigos.value.trim()) achados.innerHTML = '<li class="nao">Digite o código do imóvel, como 25i.</li>'; codigos.focus(); };
+  codigos.addEventListener('input', leCodigos); leCodigos();
+  manda.addEventListener('click', e => { if (!leCodigos()) { e.preventDefault(); faltou(); } });
+  $('#envia').addEventListener('submit', e => { e.preventDefault(); leCodigos() ? manda.click() : faltou(); });
+  function vaiEnviar() { codigos.focus({preventScroll: true}); scrollTo({top: scrollY + $('#envia').getBoundingClientRect().top - 96, behavior: calmo ? 'auto' : 'smooth'}); marcaMenu(); }
+
   /* ---------- cena: a foto de fundo ---------- */
   const nitida = $('.nitida'), fosca = $('.fosca').getContext('2d'), cena = $('#cena');
   let vez = 0;
-  function pinta(i) {
-    if (!i?.f.length) return; const eu = ++vez, img = new Image(); img.alt = ''; img.decoding = 'async'; img.src = FOTO(i, 0);
+  function pinta(i, n = 0) {
+    if (!i?.f.length) return; const eu = ++vez, img = new Image(); img.alt = ''; img.decoding = 'async'; img.src = FOTO(i, n);
     img.onload = () => {
       if (eu !== vez) return;
       const empe = img.naturalHeight > img.naturalWidth * .95 && innerWidth > innerHeight; img.classList.toggle('empe', empe); cena.toggleAttribute('data-empe', empe);
@@ -127,21 +145,25 @@ ${i.f.length > 1 ? `<div class="pontos">${i.f.slice(0, 5).map((_, k) => `<i${k ?
   const rola = () => { quadro = 0; raiz.style.setProperty('--p', Math.min(1, scrollY / (innerHeight * .55)).toFixed(3)); };
   addEventListener('scroll', () => { quadro ||= requestAnimationFrame(rola); }, {passive: true}); rola();
 
-  /* ---------- destaque: cinco fotos deitadas; se saírem do feed, entram os de maior valor ---------- */
-  const PREFERE = ['35i', '44i', '66i', '63i', '27i', '65i'];
-  const DESTAQUE = [...PREFERE.map(c => TODOS.find(i => i.c === c)), ...[...TODOS].sort((a, b) => b.p - a.p)].filter((i, n, l) => i && i.f.length && l.indexOf(i) === n).slice(0, 5);
-  let d = 0, gira = 0;
-  $('#fila').innerHTML = DESTAQUE.map((i, n) => `<button type="button" data-d="${n}" aria-label="Destaque: ${esc(i.nome)}"><img src="${esc(FOTO(i, 0))}" alt=""></button>`).join('');
+  /* ---------- destaque: os mais caros com foto boa, do maior para o menor preço; gerar.py escolhe a cada atualização ---------- */
+  const DESTAQUE = (D.destaque || []).map(([c, n]) => { const i = TODOS.find(x => x.c === c && x.f[n]); if (i) i.capa = n; return i; }).filter(Boolean);
+  for (const i of [...TODOS].sort((a, b) => b.p - a.p)) { if (DESTAQUE.length >= 4) break; if (i.f.length && !DESTAQUE.includes(i)) DESTAQUE.push(i); }
+  let d = 0, gira = 0, parou = calmo;
+  const para = () => { clearInterval(gira); gira = 0; };
+  const liga = () => { if (!parou && !gira && !aberta) gira = setInterval(() => { if (!document.hidden && scrollY < innerHeight * .5) destaca((d + 1) % DESTAQUE.length); }, 6000); };
+  $('#fila').innerHTML = DESTAQUE.map((i, n) => `<button type="button" data-d="${n}" aria-label="Destaque: ${esc(i.nome)}"><img src="${esc(FOTO(i, i.capa || 0))}" alt=""></button>`).join('');
   function destaca(n, parado) {
     d = n; const i = DESTAQUE[n];
     [...$('#fila').children].forEach((b, k) => b.setAttribute('aria-pressed', String(k === n)));
     $('#placa').innerHTML = `<div class="linha">${seloDe(i)}<span class="cod">${esc(i.ci)}, código ${esc(i.c)}</span></div><h2>${esc(i.nome)}</h2><div class="preco">${reais(i.p)}</div><div class="dados">${dadosDe(i)}</div><div class="linha"><button type="button" class="bt ouro" data-abre>Ver a ficha</button><a class="bt zap" href="${esc(i.zap)}" target="_blank" rel="noopener">${svg(I.zap)}WhatsApp</a></div>`;
-    if (!aberta) pinta(i);
-    if (parado) { clearInterval(gira); gira = 0; }
+    if (!aberta) pinta(i, i.capa);
+    if (parado) { parou = true; para(); }
   }
   $('#fila').addEventListener('click', e => { const b = e.target.closest('button'); if (b) destaca(+b.dataset.d, true); });
   $('#placa').addEventListener('click', e => { if (e.target.closest('[data-abre]')) abre(DESTAQUE[d]); });
-  $('#palco').addEventListener('pointerenter', () => { clearInterval(gira); gira = 0; });
+  /* o mouse em cima segura a foto; rolar a tela com o dedo não */
+  $('#palco').addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') para(); });
+  $('#palco').addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') liga(); });
 
   /* ---------- ficha ---------- */
   const ficha = $('#ficha'), cinema = $('#cinema');
@@ -157,12 +179,12 @@ ${i.f.length > 1 ? `<div class="pontos">${i.f.slice(0, 5).map((_, k) => `<i${k ?
   function fecha() { if (empurrei && codHash()) { empurrei = false; history.back(); } else if (codHash()) { try { history.replaceState(null, '', location.pathname + location.search); } catch { location.hash = ''; } } some(); }
   addEventListener('hashchange', () => { const c = codHash(), i = c && TODOS.find(x => x.c === c); i ? mostra(i) : some(); });
   function some() {
-    if (!aberta) return; CARTAS[TODOS.indexOf(aberta)].removeAttribute('data-aberto'); aberta = null; ficha.hidden = true; ficha.innerHTML = ''; document.body.classList.remove('com-ficha'); $('#tudo').inert = $('#barra').inert = false; pinta(DESTAQUE[d]); voltaFoco?.focus?.({preventScroll: true});
+    if (!aberta) return; CARTAS[TODOS.indexOf(aberta)].removeAttribute('data-aberto'); aberta = null; ficha.hidden = true; ficha.innerHTML = ''; document.body.classList.remove('com-ficha'); $('#tudo').inert = $('#barra').inert = false; pinta(DESTAQUE[d], DESTAQUE[d].capa); voltaFoco?.focus?.({preventScroll: true});
   }
   const vizinho = (i, p) => { const l = visiveis.includes(i) ? visiveis : TODOS; return l[(l.indexOf(i) + p + l.length) % l.length]; };
   function mostra(i) {
     if (aberta === i) return; if (!aberta) voltaFoco = document.activeElement; else CARTAS[TODOS.indexOf(aberta)].removeAttribute('data-aberto');
-    aberta = i; clearInterval(gira); gira = 0; CARTAS[TODOS.indexOf(i)].setAttribute('data-aberto', '');
+    aberta = i; parou = true; para(); CARTAS[TODOS.indexOf(i)].setAttribute('data-aberto', '');
     const mais = i.n - i.f.length;
     ficha.innerHTML = `<div class="f-topo"><span class="cod">Código ${esc(i.c)}</span><button type="button" class="ico" data-viz="-1" aria-label="Imóvel anterior">${svg(I.ant)}</button><button type="button" class="ico" data-viz="1" aria-label="Próximo imóvel">${svg(I.pro)}</button><button type="button" class="ico" data-fecha aria-label="Fechar a ficha">${svg(I.x)}</button></div>
 <div class="f-rola"><div class="galeria"><div class="tira" tabindex="0" aria-label="Fotos">${i.f.map((_, n) => `<button type="button" data-foto="${n}" aria-label="Ampliar a foto ${n + 1}"><img src="${esc(FOTO(i, n))}" alt="Foto ${n + 1}: ${esc(i.nome)}" ${n > 2 ? 'loading="lazy"' : ''}></button>`).join('')}</div>${i.f.length > 1 ? `<button type="button" class="ico ant" aria-label="Foto anterior">${svg(I.ant)}</button><button type="button" class="ico pro" aria-label="Próxima foto">${svg(I.pro)}</button>` : ''}<span class="f-num">${plural(i.f.length, 'foto', 'fotos')}${mais > 0 ? ` na prévia, ${i.n} no site` : ''}</span></div>
@@ -229,6 +251,6 @@ ${i.f.length > 1 ? `<div class="pontos">${i.f.slice(0, 5).map((_, k) => `<i${k ?
   addEventListener('load', () => { marcaMenu(); montaCor(); });
   destaca(0); aplica();
   const ini = codHash(); if (ini) { const i = TODOS.find(x => x.c === ini); if (i) mostra(i); }
-  if (!calmo && !aberta) gira = setInterval(() => { if (!document.hidden && scrollY < innerHeight * .5) destaca((d + 1) % DESTAQUE.length); }, 7000);
+  liga();
   if (!D.previa && 'serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(() => {});
 })();
