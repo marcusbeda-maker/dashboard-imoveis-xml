@@ -18,12 +18,16 @@ jobs:
         with:
           python-version: '3.x'
       - name: Gerar dashboard
-        run: python scripts/generate_dashboard.py
+        run: |
+          # baixa o feed e grava o JSON e o CSV de sitecheck (e o visual anterior, que o passo seguinte substitui)
+          python scripts/generate_dashboard.py
+          # visual em vidro: para se sobrar nome de proprietário no texto ou se o feed vier quase vazio
+          python scripts/vidro/gerar.py sitecheck/feed_vivareal_marcusbeda.xml .
       - name: Commit se mudou
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add index.html manifest.webmanifest sw.js vercel.json sitecheck/imoveis_marcusbeda.json sitecheck/imoveis_marcusbeda.csv sitecheck/feed_vivareal_marcusbeda.xml
+          git add index.html app.js menu.js dados.js manifest.webmanifest sw.js vercel.json sitecheck/imoveis_marcusbeda.json sitecheck/imoveis_marcusbeda.csv sitecheck/feed_vivareal_marcusbeda.xml
           if git diff --cached --quiet; then
             echo "Sem mudanças"
           else

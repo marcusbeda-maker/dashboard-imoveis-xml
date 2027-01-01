@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Dashboard Imóveis Marcus Béda</title>
+<meta name="claude:search" content="Vitrine de imóveis à venda em painéis de vidro: foto grande no alto, menu lateral flutuante, filtros, cartões com foto e uma ficha que flutua ao lado, com galeria, resposta pronta para copiar e WhatsApp. Também conhecida como dashboard, catálogo ou carteira de imóveis.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#131b27">
+<!--ar--><link rel="manifest" href="manifest.webmanifest">
+<meta name="description" content="Imóveis à venda em Goiânia, Senador Canedo e Aparecida de Goiânia, com fotos, preço e WhatsApp. Marcus Béda, CRECI-GO 23.152."><!--/ar-->
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500..800&family=Red+Hat+Text:wght@400..700&display=swap">
+<style>
+/*CSS*/
+</style></head><body>
+<div id="cena" aria-hidden="true"><div class="nitida"></div><canvas class="fosca" width="48" height="30"></canvas><i></i></div>
+
+<form class="barra vidro" id="barra" role="search" data-lente data-luz>
+  <label class="busca"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4.500a6.500 6.500 0 1 0 0 13 6.500 6.500 0 0 0 0-13zM15.800 15.800 20 20"/></svg><input id="q" type="search" autocomplete="off" placeholder="Código, bairro ou CEP" aria-label="Buscar código, bairro, tipo, CEP ou descrição"></label>
+  <button type="button" class="abre-filtros" id="abre" aria-expanded="false" aria-controls="filtros"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10M16 4.800a2.200 2.200 0 1 0 0 4.400 2.200 2.200 0 0 0 0-4.400zM8 14.800a2.200 2.200 0 1 0 0 4.400 2.200 2.200 0 0 0 0-4.400z"/></svg><span>Filtros</span><b id="quantos" hidden></b></button>
+  <button type="button" class="cor" id="cor" aria-expanded="false" aria-controls="cores" aria-label="Escolher a cor" hidden><i class="pedra"></i></button>
+  <div class="cores" id="cores" role="group" aria-label="Cor da página" hidden></div>
+  <div class="filtros" id="filtros">
+    <label><span>Tipo</span><select id="tipo"><option value="">Todos os tipos</option></select></label>
+    <label><span>Bairro</span><select id="bairro"><option value="">Todos os bairros</option></select></label>
+    <label><span>Cidade</span><select id="cidade"><option value="">Todas as cidades</option></select></label>
+    <label><span>Valor máximo</span><input id="valor" inputmode="numeric" autocomplete="off" placeholder="Sem limite"></label>
+    <label><span>Ordem</span><select id="ordem"><option value="">A mesma do site</option><option value="menor">Menor preço</option><option value="maior">Maior preço</option><option value="area">Maior área</option></select></label>
+  </div>
+</form>
+
+<main id="tudo">
+  <section class="palco" id="palco" aria-label="Imóveis em destaque">
+    <div class="placa vidro" id="placa" data-lente data-luz></div>
+    <div class="fila vidro" id="fila" data-lente data-luz></div>
+  </section>
+  <section class="lista-toda" id="imoveis">
+    <header class="cabeca">
+      <div><h1>Imóveis disponíveis</h1><p id="conta" role="status" aria-live="polite"></p></div>
+      <div class="modos vidro" role="group" aria-label="Como mostrar"><button type="button" data-ver="cartoes" aria-pressed="true">Cartões</button><button type="button" data-ver="linhas" aria-pressed="false">Lista</button></div>
+    </header>
+    <div class="atalhos" id="atalhos" role="group" aria-label="Atalhos">
+      <button type="button" data-max="350000">Até 350 mil</button><button type="button" data-max="500000">Até 500 mil</button><button type="button" data-max="750000">Até 750 mil</button><button type="button" data-term="jardim novo mundo">Novo Mundo</button><button type="button" data-term="recanto das minas gerais">Recanto</button><button type="button" data-term="condomínio">Condomínio</button><button type="button" data-selo="Oportunidade">Oportunidades</button><button type="button" data-selo="Alto padrão">Alto padrão</button><button type="button" class="limpar" data-clear="1">Limpar</button>
+    </div>
+    <div class="cartoes" id="cartoes"></div>
+    <div class="vazio vidro" id="vazio" hidden><p>Nenhum imóvel encontrado.</p><button type="button" class="bt" data-clear="1">Limpar a busca</button></div>
+  </section>
+  <footer>
+    <img src="assets/logo-emcaza.jpg" alt="EMCAZA Imóveis" width="96" height="96" loading="lazy"><img src="assets/logo-marcus-beda.jpg" alt="Marcus Béda, corretor de imóveis" width="96" height="96" loading="lazy">
+    <p><b>Marcus Béda</b>, corretor de imóveis, CRECI-GO 23.152<br>WhatsApp (62) 98116-2705<br><span id="fonte"></span></p>
+  </footer>
+</main>
+
+<aside class="ficha vidro" id="ficha" role="dialog" aria-labelledby="f-nome" data-lente data-luz hidden></aside>
+<dialog id="cinema" aria-label="Fotos em tela cheia"></dialog>
+
+<script>
+window.MENU_VIDRO = {marca: 'EMCAZA', nome: 'Imóveis', lembrar: 'dashboard-imoveis', aoEscolher: n => window.escolheMenu?.(n), itens: [
+  ['Mostrar', [['Todos os imóveis', null, 'grade'], ['Casas', null, 'casa'], ['Em condomínio', null, 'chave'], ['Sobrados', null, 'camadas'], ['Apartamentos', null, 'predio'], ['Lotes', null, 'lateral']]],
+  ['Até quanto', [['Até 350 mil', null, 'recibo'], ['Até 500 mil', null, 'recibo'], ['Até 750 mil', null, 'recibo']]],
+  ['Onde', [['Novo Mundo', null, 'ponto'], ['Recanto', null, 'ponto']]],
+  ['Selos', [['Oportunidades', null, 'medidor'], ['Alto padrão', null, 'orbita']]]]};
+</script>
+<script src="dados.js"></script>
+<script src="app.js"></script>
+<script src="menu.js"></script>
+</body></html>

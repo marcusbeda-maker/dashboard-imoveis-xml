@@ -3,12 +3,12 @@
   "short_name": "Imóveis",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#070d14",
-  "theme_color": "#080e15",
+  "background_color": "#131b27",
+  "theme_color": "#131b27",
   "icons": [
     {
       "src": "assets/logo-emcaza.jpg",
-      "sizes": "512x512",
+      "sizes": "800x800",
       "type": "image/jpeg",
       "purpose": "any"
     }

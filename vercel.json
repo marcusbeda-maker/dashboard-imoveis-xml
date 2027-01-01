@@ -1,5 +1,8 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    {"source": "/:pasta(sitecheck|scripts)/:resto*", "has": [{"type": "host", "value": "dashboard-imoveis-xml.vercel.app"}], "destination": "/", "permanent": false}
+  ],
   "headers": [{"source":"/(.*)","headers":[{"key":"Cache-Control","value":"public, max-age=0, must-revalidate"}]}]
 }
