@@ -87,6 +87,7 @@ input::placeholder{color:var(--mu);opacity:1}
 .cabeca{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px;margin-bottom:12px}
 .cabeca>div:first-child,.atalhos{--s:0 0 22px rgb(var(--ceu)),0 0 8px rgb(var(--ceu)/.9)}
 h1{font-size:clamp(30px,3.6vw,46px);line-height:1.05;font-weight:750;letter-spacing:-.028em;text-shadow:var(--s)}
+.cabeca>div:first-child{padding:9px 18px 11px;border-radius:22px;background:rgb(var(--ceu)/.66);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
 #conta{font-size:17px;margin-top:4px;text-shadow:var(--s);font-weight:500}
 .modos{display:flex;padding:4px;border-radius:18px}.modos button,.atalhos button{border:0;background:none;min-height:44px;padding:0 16px;border-radius:14px;font-weight:600;font-size:15px;white-space:nowrap}
 .modos [aria-pressed=true]{background:var(--ouro);color:var(--sobre)}
@@ -180,7 +181,7 @@ body.com-ficha .filtros{display:none}body.com-ficha .filtros[data-aberto]{displa
   .placa{width:100%;padding:17px 18px 16px;border-radius:26px}.placa .dados{margin-bottom:14px}.placa .bt{flex:1}
   .nitida img{object-position:50% 40%}.nitida img.empe{width:100%;-webkit-mask:none;mask:none}
   .fila{order:-1;align-self:center;padding:6px;border-radius:20px;gap:6px;max-width:100%}.fila button{width:46px;height:56px;border-radius:14px}.fila [aria-pressed=true]{width:66px}
-  .cabeca{flex-wrap:nowrap}.modos{flex:none}.modos button{padding:0 11px;font-size:14px}
+  .cabeca{flex-wrap:nowrap}.cabeca>div:first-child{padding:8px 14px 10px}h1{font-size:25px}.modos{flex:none}.modos button{padding:0 11px;font-size:14px}
   .lista-toda{padding:8px 12px 40px}.atalhos{margin-inline:-12px;padding-inline:12px}
   .cartao{aspect-ratio:auto;height:min(132vw,520px)}
   [data-ver=linhas] .cartao{height:auto;grid-template-columns:1fr}[data-ver=linhas] .foto{min-height:0;height:215px}[data-ver=linhas] .pontos{display:none}
@@ -206,7 +207,7 @@ body.com-ficha .filtros{display:none}body.com-ficha .filtros[data-aberto]{displa
     <label><span>Bairro</span><select id="bairro"><option value="">Todos os bairros</option></select></label>
     <label><span>Cidade</span><select id="cidade"><option value="">Todas as cidades</option></select></label>
     <label><span>Valor máximo</span><input id="valor" inputmode="numeric" autocomplete="off" placeholder="Sem limite"></label>
-    <label><span>Ordem</span><select id="ordem"><option value="">A mesma do site</option><option value="menor">Menor preço</option><option value="maior">Maior preço</option><option value="area">Maior área</option></select></label>
+    <label><span>Ordem</span><select id="ordem"><option value="maior">Maior preço</option><option value="menor">Menor preço</option><option value="">A mesma do site</option><option value="area">Maior área</option></select></label>
   </div>
 </form>
 

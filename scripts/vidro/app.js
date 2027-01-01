@@ -32,9 +32,9 @@
   }
 
   /* ---------- cartões ---------- */
-  const cartoes = $('#cartoes');
+  const cartoes = $('#cartoes'), PRIMEIROS = new Set([...TODOS].sort((a, b) => b.p - a.p).slice(0, 4));
   cartoes.innerHTML = TODOS.map((i, n) => `<article class="cartao" data-n="${n}">
-<button type="button" class="foto" aria-label="Abrir a ficha: ${esc(i.nome)}, ${reais(i.p)}, código ${esc(i.c)}">${i.f.length ? `<img src="${esc(FOTO(i, 0))}" alt="" loading="${n < 4 ? 'eager' : 'lazy'}" decoding="async">` : ''}</button>
+<button type="button" class="foto" aria-label="Abrir a ficha: ${esc(i.nome)}, ${reais(i.p)}, código ${esc(i.c)}">${i.f.length ? `<img src="${esc(FOTO(i, 0))}" alt="" loading="${PRIMEIROS.has(i) ? 'eager' : 'lazy'}" decoding="async">` : ''}</button>
 ${i.f.length > 1 ? `<div class="pontos">${i.f.slice(0, 5).map((_, k) => `<i${k ? '' : ' class="on"'}></i>`).join('')}</div>` : ''}${seloDe(i)}
 <div class="pe vidro"><div class="tipo"><span>${esc(i.t)}</span><span>${esc(i.c)}</span></div><h3>${esc(i.b)}</h3><div class="preco">${reais(i.p)}</div><p class="rua">${esc(i.e)}, CEP ${esc(cep(i.cep))}</p><div class="dados"><span>${esc(i.ci)}</span>${dadosDe(i, 1)}</div><p class="resumo">${esc(corta(i.x.join(' '), 220))}</p>
 <div class="acoes"><button type="button" class="bt" data-copia aria-label="Copiar resposta pronta do ${esc(i.c)}">${svg(I.copia)}<span>Copiar</span></button><a class="bt" href="${esc(i.u)}" target="_blank" rel="noopener" aria-label="Ver imóvel ${esc(i.c)} no site">${svg(I.fora)}<span>Ver</span></a><a class="bt zap" href="${esc(i.zap)}" target="_blank" rel="noopener" aria-label="WhatsApp sobre o imóvel ${esc(i.c)}">${svg(I.zap)}<span>WhatsApp</span></a></div></div></article>`).join('');
@@ -60,7 +60,7 @@ ${i.f.length > 1 ? `<div class="pontos">${i.f.slice(0, 5).map((_, k) => `<i${k ?
 
   /* ---------- filtros ---------- */
   const campo = {q: $('#q'), tipo: $('#tipo'), bairro: $('#bairro'), cidade: $('#cidade'), valor: $('#valor'), ordem: $('#ordem')};
-  const E = {q: '', tipo: '', bairro: '', cidade: '', valor: 0, ordem: '', selo: '', ver: 'cartoes'};
+  const E = {q: '', tipo: '', bairro: '', cidade: '', valor: 0, ordem: 'maior', selo: '', ver: 'cartoes'};
   const unicos = k => [...new Set(TODOS.map(i => i[k]).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'pt-BR'));
   for (const [k, c] of [['t', 'tipo'], ['b', 'bairro'], ['ci', 'cidade']]) for (const v of unicos(k)) campo[c].add(new Option(v, v));
   const MENU = {'Todos os imóveis': {}, 'Casas': {tipo: 'Casa'}, 'Em condomínio': {tipo: 'Casa em Condomínio'}, 'Sobrados': {tipo: 'Sobrado'}, 'Apartamentos': {tipo: 'Apartamento'}, 'Lotes': {tipo: 'Lote'}, 'Até 350 mil': {valor: 350000}, 'Até 500 mil': {valor: 500000}, 'Até 750 mil': {valor: 750000}, 'Novo Mundo': {q: 'jardim novo mundo'}, 'Recanto': {q: 'recanto das minas gerais'}, 'Oportunidades': {selo: 'Oportunidade'}, 'Alto padrão': {selo: 'Alto padrão'}};
@@ -118,12 +118,12 @@ ${i.f.length > 1 ? `<div class="pontos">${i.f.slice(0, 5).map((_, k) => `<i${k ?
     const pedidos = [...new Set((codigos.value.toLowerCase().match(/\d+/g) || []).map(n => String(+n)))], ok = [], nao = [];
     for (const n of pedidos) { const i = TODOS.find(x => x.c === n + 'i' || x.c === n || x.id === n); i ? ok.includes(i) || ok.push(i) : nao.push(n.length < 4 ? n + 'i' : n); }
     const vao = ok.slice(0, MAX);
-    achados.innerHTML = vao.map(i => `<li><b>${esc(i.c)}</b> ${esc(i.nome)}, ${reais(i.p)}</li>`).join('') + (nao.length ? `<li class="nao">Não achei ${esc(nao.join(', '))}. Confira o código no cartão do imóvel.</li>` : '') + (ok.length > MAX ? `<li class="nao">Vão os ${MAX} primeiros. Envie os outros depois.</li>` : '');
+    achados.innerHTML = vao.map(i => `<li><b>${esc(i.c)}</b> ${esc(i.nome)}, ${reais(i.p).replace(' ', '\u00a0')}</li>`).join('') + (nao.length ? `<li class="nao">Não achei ${esc(nao.join(', '))}. Confira o código no cartão do imóvel.</li>` : '') + (ok.length > MAX ? `<li class="nao">Vão os ${MAX} primeiros. Envie os outros depois.</li>` : '');
     if (vao.length) manda.href = `https://wa.me/${D.fone}?text=` + encodeURIComponent((vao.length === 1 ? 'Olá! Este é o imóvel que escolhi no site:' : 'Olá! Estes são os imóveis que escolhi no site:') + '\n\n' + vao.map(resumo).join('\n\n')); else manda.removeAttribute('href');
     manda.setAttribute('aria-disabled', String(!vao.length)); manda.lastElementChild.textContent = vao.length > 1 ? `Enviar ${vao.length}` : 'Enviar';
     return vao.length;
   }
-  const faltou = () => { if (!codigos.value.trim()) achados.innerHTML = '<li class="nao">Digite o código do imóvel, como 25i.</li>'; codigos.focus(); };
+  const faltou = () => { if (!achados.children.length) achados.innerHTML = '<li class="nao">Digite o código do imóvel, como 25i.</li>'; codigos.focus(); };
   codigos.addEventListener('input', leCodigos); leCodigos();
   manda.addEventListener('click', e => { if (!leCodigos()) { e.preventDefault(); faltou(); } });
   $('#envia').addEventListener('submit', e => { e.preventDefault(); leCodigos() ? manda.click() : faltou(); });
