@@ -5,7 +5,7 @@
 								<Email>contato@imobibrasil.com.br</Email>
 								<ContactName>ImobiBrasil</ContactName>
 								<Telephone>(18) 3222-0557</Telephone>
-								<PublishDate>2027-01-01T11:21:00</PublishDate>
+								<PublishDate>2027-01-01T22:21:00</PublishDate>
 								<Logo>https://www.imobibrasil.com.br/imagens/logo_imobibrasil.png</Logo>
 							  </Header>
 
@@ -410,12 +410,12 @@
 
 <Location displayAddress="All">
 	<Country abbreviation="BR">Brasil</Country>
-	<Address>Rua JB 6</Address><StreetNumber>1</StreetNumber><Complement>Casa</Complement><Latitude>-16.62635000</Latitude><Longitude>-49.31066000</Longitude><PostalCode>74594160</PostalCode><State abbreviation="GO">Goiás</State><City>Goiânia</City><Neighborhood><![CDATA[Residencial Jardim Belvedere Expansão]]></Neighborhood>
+	<Address>Rua JB 6</Address><StreetNumber>1</StreetNumber><Complement>Casa</Complement><Latitude>-16.62635</Latitude><Longitude>-49.31066</Longitude><PostalCode>74594160</PostalCode><State abbreviation="GO">Goiás</State><City>Goiânia</City><Neighborhood><![CDATA[Residencial Jardim Belvedere Expansão]]></Neighborhood>
 </Location>
 <Details>
 	<PropertyType>Residential / Home</PropertyType>
 	<UsageType>Residential</UsageType>
-	<Description><![CDATA[3 Suites &lt;br&gt; &lt;br&gt; Uma com closet &lt;br&gt; &lt;br&gt; Jardim de inverno &lt;br&gt; &lt;br&gt; Piscina aquecida &lt;br&gt; &lt;br&gt; Área de churrasco &lt;br&gt; &lt;br&gt; Área de serviço &lt;br&gt; &lt;br&gt; área gourmet &lt;br&gt; &lt;br&gt; Banheiro externo &lt;br&gt; &lt;br&gt; Lote 300 metros &lt;br&gt; &lt;br&gt; Construído 180 metros &lt;br&gt; &lt;br&gt; Rica em armários &lt;br&gt; &lt;br&gt; Valor de venda 950 mil]]></Description>
+	<Description><![CDATA[3 SuitesUma com closetJardim de inverno Piscina aquecidaÁrea de churrascoÁrea de serviçoárea gourmetBanheiro externoLote 300 metrosConstruído 180 metrosRica em armáriosValor de venda 949.999,00 mil &lt;br&gt; &lt;br&gt; &lt;br&gt; Observação: &lt;br&gt; &lt;br&gt; &lt;br&gt; Pontos Fortes: &lt;br&gt; ]]></Description>
 	<Features><Feature>Heating</Feature><Feature>Electronic Gate</Feature><Feature>Maid's Quarters</Feature><Feature>Copa</Feature><Feature>Close to shopping centers</Feature><Feature>Close to schools</Feature></Features>
 	<ListPrice currency="BRL">949999</ListPrice><PropertyAdministrationFee currency="BRL" period="Monthly">0</PropertyAdministrationFee>
 	
@@ -449,17 +449,17 @@
 
 <Location displayAddress="All">
 	<Country abbreviation="BR">Brasil</Country>
-	<Address>Rua Morrinhos</Address><StreetNumber>1</StreetNumber><Complement>Casa</Complement><Latitude>-16.69828000</Latitude><Longitude>-49.18683000</Longitude><PostalCode>75254473</PostalCode><State abbreviation="GO">Goiás</State><City>Senador Canedo</City><Neighborhood><![CDATA[Residencial Marilia]]></Neighborhood>
+	<Address>Rua Morrinhos</Address><StreetNumber>1</StreetNumber><Complement>Casa</Complement><Latitude>-16.69828</Latitude><Longitude>-49.18683</Longitude><PostalCode>75254473</PostalCode><State abbreviation="GO">Goiás</State><City>Senador Canedo</City><Neighborhood><![CDATA[Residencial Marilia]]></Neighborhood>
 </Location>
 <Details>
 	<PropertyType>Residential / Home</PropertyType>
 	<UsageType>Residential</UsageType>
-	<Description><![CDATA[*Casa 3Q c/ Piscina* &lt;br&gt; Residencial Marília &lt;br&gt; *Valor: R$ 870.000,00* &lt;br&gt; &lt;br&gt; Acabamento de altíssimo padrão. &lt;br&gt; Lote 360m2 &lt;br&gt; 175m2 de construção; &lt;br&gt; 3 Quartos, sendo 2 suítes com c/ iluminação decorativa em LED &lt;br&gt; 3 banheiros e 1 lavabo da piscina &lt;br&gt; Piscina completa com hidromassagem, aquecimento, cascata e iluminação em LED; deck amplo e ducha externa; &lt;br&gt; Área gourmet c/ churrasqueira, balcão amplo e pia; &lt;br&gt; Iluminação decorativa em LED na garagem, sala de estar e cozinha e quartos: &lt;br&gt; Cozinha integrada à sala de estar e área da piscina: &lt;br&gt; Decoração simulando painel ripado na fachada da casa; &lt;br&gt; Área de serviço c/ lavanderia; &lt;br&gt; Garagem ampla &lt;br&gt; &lt;br&gt; ]]></Description>
+	<Description><![CDATA[*Casa 3Q c Piscina*Residencial Marília*Valor: R$ 870.000,00*Acabamento de altíssimo padrão. - Lote 360m2 - 175m2 de construção; - 3 Quartos, sendo 2 suítes com c iluminação decorativa em LED - 3 banheiros e 1 lavabo da piscina - Piscina completa com hidromassagem, aquecimento, cascata e iluminação em LED; deck amplo e ducha externa; - Área gourmet c churrasqueira, balcão amplo e pia; - Iluminação decorativa em LED na garagem, sala de estar e cozinha e quartos: - Cozinha integrada à sala de estar e área da piscina: - Decoração simulando painel ripado na fachada da casa; - Área de serviço c lavanderia; - Garagem ampla &lt;br&gt; &lt;br&gt; &lt;br&gt; Observação: &lt;br&gt; &lt;br&gt; &lt;br&gt; Pontos Fortes: &lt;br&gt; ]]></Description>
 	<Features><Feature>Maid's Quarters</Feature><Feature>Copa</Feature><Feature>Kitchen</Feature><Feature>Close to schools</Feature></Features>
 	<ListPrice currency="BRL">870000</ListPrice>
 	
 	<LotArea unit="square metres">360</LotArea>
-	<LivingArea unit="square metres">172</LivingArea>
+	<LivingArea unit="square metres">175</LivingArea>
 	<Bedrooms>3</Bedrooms>
 	<Bathrooms>5</Bathrooms>
 	<Suites>3</Suites>
@@ -571,11 +571,11 @@
 <Details>
 	<PropertyType>Residential / Home</PropertyType>
 	<UsageType>Residential</UsageType>
-	<Description><![CDATA[Nova; &lt;br&gt; Aceita financiamento; &lt;br&gt; 02 quartos sendo um suíte; &lt;br&gt; Sala com pé direito alto; &lt;br&gt; Cozinha; &lt;br&gt; Banheiro social; &lt;br&gt; Hall; &lt;br&gt; Área de serviço; &lt;br&gt; Área gourmet; &lt;br&gt; Garagem; &lt;br&gt; Tem um ótima localização, rico em comércio, acabamento premium. &lt;br&gt; Lote com 122 metros &lt;br&gt; Construídos 95 metros &lt;br&gt; Valor 450 mil &lt;br&gt; &lt;br&gt; ]]></Description>
+	<Description><![CDATA[Nova;Aceita financiamento;02 quartos sendo um suíte;Sala com pé direito alto;Cozinha;Banheiro social;Hall;Área de serviço;Área gourmet;Garagem;Tem um ótima localização, rico em comércio, acabamento premium.Lote com 122 metrosConstruídos 95 metrosValor 450 mil &lt;br&gt; &lt;br&gt; &lt;br&gt; Observação: &lt;br&gt; &lt;br&gt; &lt;br&gt; Pontos Fortes: &lt;br&gt; ]]></Description>
 	<Features><Feature>Maid's Quarters</Feature><Feature>Kitchen</Feature><Feature>Close to shopping centers</Feature><Feature>Close to schools</Feature></Features>
 	<ListPrice currency="BRL">450000</ListPrice><PropertyAdministrationFee currency="BRL" period="Monthly">0</PropertyAdministrationFee>
 	
-	<LotArea unit="square metres">127</LotArea>
+	<LotArea unit="square metres">122</LotArea>
 	<LivingArea unit="square metres">95</LivingArea>
 	<Bedrooms>2</Bedrooms>
 	<Bathrooms>2</Bathrooms>
@@ -839,17 +839,17 @@
 
 <Location displayAddress="All">
 	<Country abbreviation="BR">Brasil</Country>
-	<Address>Avenida Liberdade</Address><StreetNumber>1</StreetNumber><Complement>casa</Complement><Latitude>-16.69480000</Latitude><Longitude>-49.21389000</Longitude><PostalCode>74730010</PostalCode><State abbreviation="GO">Goiás</State><City>Goiânia</City><Neighborhood><![CDATA[Conjunto Riviera]]></Neighborhood>
+	<Address>Avenida Liberdade</Address><StreetNumber>1</StreetNumber><Complement>casa</Complement><Latitude>-16.6948</Latitude><Longitude>-49.21389</Longitude><PostalCode>74730010</PostalCode><State abbreviation="GO">Goiás</State><City>Goiânia</City><Neighborhood><![CDATA[Conjunto Riviera]]></Neighborhood>
 </Location>
 <Details>
 	<PropertyType>Residential / Home</PropertyType>
 	<UsageType>Residential</UsageType>
-	<Description><![CDATA[Casa de esquina no Riviera localizada na Avenida Liberdade, principal do Bairro, rica em comércio local, escola, farmácia, mercado e padaria. &lt;br&gt; Com 03 quartos sendo uma suíte, semi mobiliada; &lt;br&gt; Garagem ampla para até 3 carros; &lt;br&gt; Um pequena sala que pode vira um office ou quarto; &lt;br&gt; Despensa; &lt;br&gt; Banheiro social; &lt;br&gt; Área de serviço; &lt;br&gt; Jardim de inverno &lt;br&gt; Terreno com cerca 270 metros; &lt;br&gt; Área construída com cerca de 250 meros; &lt;br&gt; Valor de venda 850 mil no estado atual ou com pintura nova 890 mil &lt;br&gt; ]]></Description>
+	<Description><![CDATA[Casa de esquina no Riviera localizada na Avenida Liberdade, principal do Bairro, rica em comércio local, escola, farmácia, mercado e padaria.Com 03 quartos sendo uma suíte, semi mobiliada;Garagem ampla para até 3 carros;Um pequena sala que pode vira um office ou quarto;Despensa;Banheiro social;Área de serviço;Jardim de invernoTerreno com cerca 270 metros;Área construída com cerca de 250 meros;Valor de venda 850 mil no estado atual ou com pintura nova 890 mil &lt;br&gt; &lt;br&gt; &lt;br&gt; Observação: &lt;br&gt; &lt;br&gt; &lt;br&gt; Pontos Fortes: &lt;br&gt; ]]></Description>
 	<Features><Feature>Electronic Gate</Feature><Feature>Maid's Quarters</Feature><Feature>Copa</Feature><Feature>Kitchen</Feature><Feature>Pantry</Feature><Feature>Close to shopping centers</Feature><Feature>Close to schools</Feature></Features>
 	<ListPrice currency="BRL">850000</ListPrice>
 	
 	<LotArea unit="square metres">270</LotArea>
-	<LivingArea unit="square metres">270</LivingArea>
+	<LivingArea unit="square metres">250</LivingArea>
 	<Bedrooms>3</Bedrooms>
 	<Bathrooms>2</Bathrooms>
 	<Suites>1</Suites>
@@ -1039,7 +1039,7 @@
 <Details>
 	<PropertyType>Residential / Sobrado</PropertyType>
 	<UsageType>Residential</UsageType>
-	<Description><![CDATA[CONDOMÍNIO JARDINS BARCELONA &lt;br&gt; &lt;br&gt; - Sobrado com 272,00m2 construídos; &lt;br&gt; &lt;br&gt; - Lote : 361m2; &lt;br&gt; - Valor: R$: *1.620.000,00* &lt;br&gt; Taxa Condomínio 710,00 &lt;br&gt; Sendo:   &lt;br&gt; &lt;br&gt; 5 suítes, sendo 4 suítes no pavimento superior e 1 suíte no pavimento inferior &lt;br&gt; &lt;br&gt; &lt;br&gt; Sala 02 ambientes Integrada com a cozinha &lt;br&gt; &lt;br&gt; Dispensa &lt;br&gt; &lt;br&gt; Gourmet com churrasqueira &lt;br&gt; &lt;br&gt; Área Serviço bem Privativa &lt;br&gt; &lt;br&gt; Área Lazer Completa : &lt;br&gt; Piscina(preparação p/ aquecimento), Cascata, Ducha Fria, banheiro com chuveiro &lt;br&gt;  &lt;br&gt; 01 Lavabo &lt;br&gt; &lt;br&gt; . 01 Banheiro na área de lazer &lt;br&gt; &lt;br&gt; Esquadrias em Aluminio &lt;br&gt; &lt;br&gt; Porcelanatos 87X87 &lt;br&gt; &lt;br&gt; Iluminacao Completa tudo em LED. &lt;br&gt;   Banheiros Montados com Nichos &lt;br&gt; &lt;br&gt; Paisagismo Completo &lt;br&gt; &lt;br&gt; Preparação p/Aquecimento solar nos chuveiros, pias e cozinha &lt;br&gt; Acabamento fino para &lt;br&gt; pessoas exigentes &lt;br&gt; Ótima Localização no Condomínio!  &lt;br&gt; &lt;br&gt; Obs : &lt;br&gt; - valor pode ser alterado sem aviso previo-*]]></Description>
+	<Description><![CDATA[CONDOMÍNIO JARDINS BARCELONA - Sobrado com 272,00m2 construídos; - Lote : 361m2; - Valor: R$: *1.6240.000,00* --Taxa Condomínio 710,00Sendo:      - - 5 suítes, sendo 4 suítes no pavimento superior e 1 suíte no pavimento inferior - Sala 02 ambientes Integrada com a cozinha - Dispensa - Gourmet com churrasqueira - Área Serviço bem Privativa - Área Lazer Completa :Piscina(preparação p aquecimento), Cascata, Ducha Fria, banheiro com chuveiro - 01 Lavabo. 01 Banheiro na área de lazer - Esquadrias em Aluminio - Porcelanatos 87X87 - Iluminacao Completa tudo em LED. --Banheiros Montados com Nichos - Paisagismo Completo - Preparação pAquecimento solar nos chuveiros, pias e cozinha - Acabamento fino parapessoas exigentes - Ótima Localização no Condomínio!   Obs : - valor pode ser alterado sem aviso previo-* &lt;br&gt; &lt;br&gt; &lt;br&gt; Observação: &lt;br&gt; &lt;br&gt; &lt;br&gt; Pontos Fortes: &lt;br&gt; ]]></Description>
 	<Features><Feature>Maid's Quarters</Feature><Feature>Fenced Yard</Feature><Feature>Copa</Feature><Feature>Kitchen</Feature><Feature>Pantry</Feature><Feature>Close to schools</Feature></Features>
 	<ListPrice currency="BRL">1640000</ListPrice><PropertyAdministrationFee currency="BRL" period="Monthly">600.00</PropertyAdministrationFee>
 	
@@ -1156,7 +1156,7 @@
 <Details>
 	<PropertyType>Residential / Sobrado</PropertyType>
 	<UsageType>Residential</UsageType>
-	<Description><![CDATA[Sobrado de Alto Padrão à Venda Recanto das Minas Gerais Goiânia Apresentamos este magnífico sobrado de alto padrão, localizado no tradicional Recanto das Minas Gerais, uma das regiões mais valorizadas de Goiânia. Um imóvel novo, com projeto moderno, acabamento premium e preparado para oferecer conforto, tecnologia e sofisticação para toda a família. Com 300 m² de terreno e 190,99 m² de área construída, este sobrado foi cuidadosamente planejado para proporcionar ambientes amplos, funcionais e elegantes. Além disso, já está preparado para automação residencial, compatível com Alexa e Google Home, trazendo mais praticidade ao seu dia a dia. A localização é um dos grandes diferenciais, estando próximo ao Shopping Flamboyant, aeroporto, escolas, supermercados, comércios e ao centro de Goiânia, oferecendo excelente mobilidade e qualidade de vida. Destaques do imóvel: * 300 m² de terreno;* 190,99 m² de área construída;* 03 suítes, sendo 02 no pavimento superior e 01 no térreo;* Sala de TV integrada à sala de jantar;* Sala íntima com sacada e guarda-corpo em aço inox;* Lavabo;* Cozinha integrada à área gourmet;* Área gourmet completa;* Piscina com hidromassagem;* Aquecimento solar;* Água quente nos banheiros e na cozinha;* Área de serviço independente;* Despensa;* Garagem para até 03 veículos;* Portão social para pedestres;* Sistema de infraestrutura pronto para instalação de ar-condicionado (aparelhos não inclusos). Acabamentos e diferenciais: * Acabamento premium;* Rodapés embutidos;* Escada em granito;* Corrimão em aço inox;* Lustres instalados nas salas;* Pintura cristalizada em diversos ambientes;* Paisagismo completo;* Cerca elétrica;* Sistema de câmeras de segurança;* Imóvel novo, pronto para morar. Aceita financiamento bancário. Se você procura um imóvel moderno, elegante, seguro e com excelente localização, este sobrado reúne tudo o que há de melhor em conforto, tecnologia e qualidade construtiva.Valor de venda 1.300.000,00 Agende sua visita e venha conhecer de perto este excelente imóvel!]]></Description>
+	<Description><![CDATA[Sobrado de Alto Padrão à Venda - Recanto das Minas Gerais GoiâniaApresentamos este magnífico sobrado de alto padrão, localizado no tradicional Recanto das Minas Gerais, uma das regiões mais valorizadas de Goiânia. Um imóvel novo, com projeto moderno, acabamento premium e preparado para oferecer conforto, tecnologia e sofisticação para toda a família.Com 300 m² de terreno e 190,99 m² de área construída, este sobrado foi cuidadosamente planejado para proporcionar ambientes amplos, funcionais e elegantes. Além disso, já está preparado para automação residencial, compatível com Alexa e Google Home, trazendo mais praticidade ao seu dia a dia.A localização é um dos grandes diferenciais, estando próximo ao Shopping Flamboyant, aeroporto, escolas, supermercados, comércios e ao centro de Goiânia, oferecendo excelente mobilidade e qualidade de vida.Destaques do imóvel:* 300 m² de terreno;* 190,99 m² de área construída;* 03 suítes, sendo 02 no pavimento superior e 01 no térreo;* Sala de TV integrada à sala de jantar;* Sala íntima com sacada e guarda-corpo em aço inox;* Lavabo;* Cozinha integrada à área gourmet;* Área gourmet completa;* Piscina com hidromassagem;* Aquecimento solar;* Água quente nos banheiros e na cozinha;* Área de serviço independente;* Despensa;* Garagem para até 03 veículos;* Portão social para pedestres;* Sistema de infraestrutura pronto para instalação de ar-condicionado (aparelhos não inclusos).Acabamentos e diferenciais:* Acabamento premium;* Rodapés embutidos;* Escada em granito;* Corrimão em aço inox;* Lustres instalados nas salas;* Pintura cristalizada em diversos ambientes;* Paisagismo completo;* Cerca elétrica;* Sistema de câmeras de segurança;* Imóvel novo, pronto para morar.Aceita financiamento bancário.Se você procura um imóvel moderno, elegante, seguro e com excelente localização, este sobrado reúne tudo o que há de melhor em conforto, tecnologia e qualidade construtiva.Valor de venda 1.130.000,00Agende sua visita e venha conhecer de perto este excelente imóvel! &lt;br&gt; &lt;br&gt; &lt;br&gt; Observação: &lt;br&gt; &lt;br&gt; &lt;br&gt; Pontos Fortes: &lt;br&gt; ]]></Description>
 	<Features><Feature>Massage Room</Feature><Feature>Spa</Feature><Feature>Maid's Quarters</Feature><Feature>Copa</Feature><Feature>Kitchen</Feature><Feature>Pantry</Feature><Feature>Close to shopping centers</Feature><Feature>Close to schools</Feature></Features>
 	<ListPrice currency="BRL">1130000</ListPrice><PropertyAdministrationFee currency="BRL" period="Monthly">0</PropertyAdministrationFee>
 	
@@ -1468,12 +1468,12 @@
 <Details>
 	<PropertyType>Residential / Home</PropertyType>
 	<UsageType>Residential</UsageType>
-	<Description><![CDATA[Casa de Esquina a venda no Grande Retiro ao lado da Vila Pedroso na Região Leste Goiânia, acesso rápido ao Novo mundo, paço municipal e BR153. &lt;br&gt; Imóvel diferenciado com 05 quartos, sendo 02 suítes; &lt;br&gt; 03 banheiros totalizando 05; &lt;br&gt; Área de serviço com despensa; &lt;br&gt; Sala; &lt;br&gt; Sala de jantar; &lt;br&gt; Cozinha; &lt;br&gt; Garagem para até 4 Carros; &lt;br&gt; Área Gourmet; &lt;br&gt; Cozinha extra com despensa; &lt;br&gt; Os quartos são divididos entre internos com armários planejados e 2 externos para receber aquela visita, sendo um com armário. &lt;br&gt; O lote tem fração de 375 metros; &lt;br&gt; &lt;br&gt; Oportunidade única com valor abaixo de mercado de R$800.000,00 &lt;br&gt; Área construída de 256 metros &lt;br&gt; &lt;br&gt; Marcus Beda &lt;br&gt; Corretor de Imóveis &lt;br&gt; Creci 23.152 &lt;br&gt; www.marcusbeda.com.br &lt;br&gt; www.marcusbedacorretor.com &lt;br&gt; #RegiaoLesteGoiania #GrandeRetiroGoiania #VilaPedrosoGoiania #JardimNovoMundoGoiania #PacoMunicipalGoiania #ImoveisGoiania #GoianiaLeste #CasaDeEsquina #Casa5Quartos #CasaComEspacoGourmet #CasaAmpla #ImovelComSuite #Garagem4Carros #TerrenoGrande #CasaAVendaGoiania #ImovelParaFinanciar #FinanciamentoImobiliario #OportunidadeGoiania #ImovelAbaixoDoMercado #CasaPropriaGoiania #ComprarCasaGoiania #InvestimentoGoiania &lt;br&gt; &lt;br&gt; &lt;br&gt; &lt;br&gt; Pontos Fortes: Localização com acessos rápidos.]]></Description>
+	<Description><![CDATA[Casa de Esquina a venda no Grande Retiro ao lado da Vila Pedroso na Região Leste Goiânia, acesso rápido ao Novo mundo, paço municipal e BR153.Imóvel diferenciado com 05 quartos, sendo 02 suítes;03 banheiros totalizando 05;Área de serviço com despensa;Sala;Sala de jantar;Cozinha;Garagem para até 4 Carros;Área Gourmet;Cozinha extra com despensa;Os quartos são divididos entre internos com armários planejados e 2 externos para receber aquela visita, sendo um com armário.O lote tem fração de 375 metros;Oportunidade única com valor abaixo de mercado de R$800.000,00Área construída de 256 metrosMarcus BedaCorretor de ImóveisCreci 23.152www.marcusbeda.com.brwww.marcusbedacorretor.com#RegiaoLesteGoiania #GrandeRetiroGoiania #VilaPedrosoGoiania #JardimNovoMundoGoiania #PacoMunicipalGoiania #ImoveisGoiania #GoianiaLeste #CasaDeEsquina #Casa5Quartos #CasaComEspacoGourmet #CasaAmpla #ImovelComSuite #Garagem4Carros #TerrenoGrande #CasaAVendaGoiania #ImovelParaFinanciar #FinanciamentoImobiliario #OportunidadeGoiania #ImovelAbaixoDoMercado #CasaPropriaGoiania #ComprarCasaGoiania #InvestimentoGoiania &lt;br&gt; &lt;br&gt; &lt;br&gt; Observação: &lt;br&gt; &lt;br&gt; &lt;br&gt; Pontos Fortes: Localização com acessos rápidos. &lt;br&gt; ]]></Description>
 	<Features><Feature>Maid's Quarters</Feature><Feature>Copa</Feature><Feature>Kitchen</Feature><Feature>Pantry</Feature><Feature>Close to schools</Feature></Features>
 	<ListPrice currency="BRL">800000</ListPrice>
 	
 	<LotArea unit="square metres">375</LotArea>
-	<LivingArea unit="square metres">200</LivingArea>
+	<LivingArea unit="square metres">256</LivingArea>
 	<Bedrooms>5</Bedrooms>
 	<Bathrooms>5</Bathrooms>
 	<Suites>2</Suites>
@@ -1507,12 +1507,12 @@
 <Details>
 	<PropertyType>Residential / Condo</PropertyType>
 	<UsageType>Residential</UsageType>
-	<Description><![CDATA[Casa Sub Térrea no Jardins Nápoles lote com 360m² Área total 197m² de Contruçao. &lt;br&gt; Com 03 Suítes (Sendo uma master); &lt;br&gt; Sala de Jantar e Sala de Estar com lavabo &lt;br&gt; Cozinha com armários planejados para facilitar seu dia, Área gourmet com lavabo, Escaninho; &lt;br&gt; 02 Vagas garagem coberta; &lt;br&gt; Piscina; &lt;br&gt; Diferenciais: Piscina Aquecida, armários na cozinha e armários na área gourmet além de armários no closet; &lt;br&gt; Aquecimento de água em todos os pontos da casa; &lt;br&gt; 2 lavabos, escaninho; &lt;br&gt; Projeto Luminotécnico; &lt;br&gt; &lt;br&gt; *R$ 1.5000,000,00 &lt;br&gt; &lt;br&gt; Marcus Béda &lt;br&gt; Corretor de Imóveis &lt;br&gt; Creci 23.152 F &lt;br&gt; 62 981162705 &lt;br&gt; www.marcusbeda.com.br &lt;br&gt; www.marcusbedacorretor.com &lt;br&gt; &lt;br&gt; 197 construídos &lt;br&gt; 360 lote &lt;br&gt; Cep 75254176 ou 186 final &lt;br&gt; Valor 1500.000 &lt;br&gt; ]]></Description>
+	<Description><![CDATA[Casa Sub Térrea no Jardins Nápoles lote com 360m² Área total 197m² de Contruçao.Com 03 Suítes (Sendo uma master);Sala de Jantar e Sala de Estar com lavaboCozinha com armários planejados para facilitar seu dia, Área gourmet com lavabo, Escaninho;02 Vagas garagem coberta;Piscina;Diferenciais: Piscina Aquecida, armários na cozinha e armários na área gourmet além de armários no closet;Aquecimento de água em todos os pontos da casa;2 lavabos, escaninho;Projeto Luminotécnico;*R$ 1.5000,000,00Marcus BédaCorretor de ImóveisCreci 23.152 F62 981162705www.marcusbeda.com.brwww.marcusbedacorretor.com197 construídos360 loteCep 75254176 ou 186 finalValor 1500.000 &lt;br&gt; &lt;br&gt; &lt;br&gt; Observação: &lt;br&gt; &lt;br&gt; &lt;br&gt; Pontos Fortes: &lt;br&gt; ]]></Description>
 	<Features><Feature>Fenced Yard</Feature><Feature>Maid's Quarters</Feature><Feature>Copa</Feature><Feature>Kitchen</Feature><Feature>Close to schools</Feature></Features>
 	<ListPrice currency="BRL">1500000</ListPrice><PropertyAdministrationFee currency="BRL" period="Monthly">600.00</PropertyAdministrationFee>
 	
 	<LotArea unit="square metres">360</LotArea>
-	<LivingArea unit="square metres">196</LivingArea>
+	<LivingArea unit="square metres">197</LivingArea>
 	<Bedrooms>3</Bedrooms>
 	<Bathrooms>4</Bathrooms>
 	<Suites>3</Suites>
@@ -1663,12 +1663,12 @@
 <Details>
 	<PropertyType>Residential / Home</PropertyType>
 	<UsageType>Residential</UsageType>
-	<Description><![CDATA[ Casa térrea de alto padrão no Residencial Havaí! &lt;br&gt; Na Região leste opção para quem não acha no Jao, mais mora próximo, ao lado da BR153 é antiga Agetop, acesso rápido ao aeroporto é região central. Nova é aceita financiamento. &lt;br&gt; &lt;br&gt; 165m² de construção &lt;br&gt; Lote de 260m² &lt;br&gt; &lt;br&gt; 3 quartos, sendo 1 suíte com closet &lt;br&gt; Banheiro social + lavabo &lt;br&gt; Escritório &lt;br&gt; Garagem para 4 veículos &lt;br&gt; Área gourmet &lt;br&gt; Piscina de vinil, aquecida e com cascata, hidromassagem e deck &lt;br&gt; A foto da piscina é meramente ilustrativa, a foto verdadeira é a inacabada.* &lt;br&gt; &lt;br&gt; Obs: BRINDE e sem garantia &lt;br&gt; Fechadura eletrônica e Coifa &lt;br&gt; &lt;br&gt; R$ 890.000,00 &lt;br&gt; &lt;br&gt; Marcus Béda &lt;br&gt; Corretor de Imóveis &lt;br&gt; Creci 23.152 &lt;br&gt; Fone 62.981162705 &lt;br&gt; www.marcusbeda.com.br &lt;br&gt; www.marcusbedacorretor.com &lt;br&gt; &lt;br&gt; ]]></Description>
+	<Description><![CDATA[ Casa térrea de alto padrão no Residencial Havaí!Na Região leste opção para quem não acha no Jao, mais mora próximo, ao lado da BR153 é antiga Agetop, acesso rápido ao aeroporto é região central. Nova é aceita financiamento. 165m² de construção Lote de 260m² 3 quartos, sendo 1 suíte com closet Banheiro social + lavabo Escritório Garagem para 4 veículos Área gourmet Piscina de vinil, aquecida e com cascata, hidromassagem e deckA foto da piscina é meramente ilustrativa, a foto verdadeira é a inacabada.*Obs: BRINDE e sem garantiaFechadura eletrônica e Coifa R$ 890.000,00Marcus BédaCorretor de ImóveisCreci 23.152Fone 62.981162705www.marcusbeda.com.brwww.marcusbedacorretor.com &lt;br&gt; &lt;br&gt; &lt;br&gt; Observação: &lt;br&gt; &lt;br&gt; &lt;br&gt; Pontos Fortes: &lt;br&gt; ]]></Description>
 	<Features><Feature>Maid's Quarters</Feature><Feature>Kitchen</Feature><Feature>Close to schools</Feature></Features>
 	<ListPrice currency="BRL">890000</ListPrice>
 	
 	<LotArea unit="square metres">260</LotArea>
-	<LivingArea unit="square metres">160</LivingArea>
+	<LivingArea unit="square metres">165</LivingArea>
 	<Bedrooms>3</Bedrooms>
 	<Bathrooms>3</Bathrooms>
 	<Suites>1</Suites>
@@ -1741,12 +1741,12 @@
 <Details>
 	<PropertyType>Residential / Condo</PropertyType>
 	<UsageType>Residential</UsageType>
-	<Description><![CDATA[Condomínio Portal do Sol Garden Golf &lt;br&gt; &lt;br&gt; Vendo excelente Casa térrea nova , completa em marcenaria , casa toda inteligente e automatizada. &lt;br&gt; &lt;br&gt; Lote : 567 metros quadrados . &lt;br&gt; Construção : 290 metros quadrados com piscina. &lt;br&gt; &lt;br&gt; Projeto diferenciado, moderno, inovador, funcional, assinado pelo renomado arquiteto Leandro Francis ( Estúdio LF arquitetura ) reconhecido como um dos melhores arquitetos do Brasil com vários projetos e prêmios internacionais. &lt;br&gt; &lt;br&gt; Acabamento diferenciado de excelente qualidade. &lt;br&gt; &lt;br&gt; 3 suítes plenas + espaço para escritório , sendo 2 suítes com closet e claraboia. &lt;br&gt; Casa toda Automatizada no comando de voz (Alexa) com interruptores de touch inteligente. &lt;br&gt; Usina de geração própria de energia já homologado. &lt;br&gt; Repleta em armários , entregue com moveis Planejados de excelente qualidade em todos os ambientes ( cozinha , área gourmet, área de serviço , dispensa , 3 suítes , escritório, closet e banheiros . &lt;br&gt; Jardim todo automatizado. &lt;br&gt; &lt;br&gt; Esquadrias de alumínio e vidros temperado automatizadas nas 3 suites. &lt;br&gt; Porcelanato 1,20x1,20 , vigas protendidas na fachada , pé direito duplo &lt;br&gt; Água quente e nicho em todos os banheiros, cozinha, área gourmet e lavabo. &lt;br&gt; Churrasqueira a carvão revestida de pedra natural. &lt;br&gt; Piscina toda no porcelanato com pedra natural, aquecida com energia solar, hidromassagem, prainha, iluminação em led , banheiro externo, cascata toda revestida na pedra natural com um lindo jardim suspenso e ducha. &lt;br&gt; Deck de madeira natural todo no ipê em volta da piscina. &lt;br&gt; Paisagismo com toda iluminação pronta já com plantas adultas, bastante área verde em volta da piscina e da casa. &lt;br&gt; Projeto luminotécnico pronto em todos os ambientes da casa, led. &lt;br&gt; Garagem para 6 carros sendo 3 cobertos. &lt;br&gt; Balcão, pia e banheiros com mármore importado. &lt;br&gt; Torneiras com Monocomando de água fria/quente instaladas em todos os ambientes . &lt;br&gt; Casa de Gás para gás industrial com toda tubulação pronta. &lt;br&gt; Granitina nas calçadas externas e internas. &lt;br&gt; Tubulação de ar condicionado toda pronto. &lt;br&gt; luz natural em todos os ambientes . &lt;br&gt; &lt;br&gt; Construída com muito carinho para pessoas exigentes e especiais , pensando nos mínimos detalhes para o conforto e praticidade do dia a dia , com bastante espaço na área de lazer para desfrutar com os amigos e familiares sem tirar a liberdade das partes internas da casa. &lt;br&gt; &lt;br&gt; Excelente oportunidade , podendo ser financiado por qualquer banco, pelo investimento de R$ R$3500.000,00 &lt;br&gt; &lt;br&gt; Residencial Portal do Sol Garden Golf, o condomínio com alta valorização em Goiânia nos últimos anos , um excelente investimento para morar ou alugar.]]></Description>
+	<Description><![CDATA[Condomínio Portal do Sol Garden GolfVendo excelente Casa térrea nova , completa em marcenaria , casa toda inteligente e automatizada.Lote : 567 metros quadrados .Construção : 290 metros quadrados com piscina.Projeto diferenciado, moderno, inovador, funcional, assinado pelo renomado arquiteto Leandro Francis ( Estúdio LF arquitetura ) reconhecido como um dos melhores arquitetos do Brasil com vários projetos e prêmios internacionais.Acabamento diferenciado de excelente qualidade. 3 suítes plenas + espaço para escritório , sendo 2 suítes com closet e claraboia. Casa toda Automatizada no comando de voz (Alexa) com interruptores de touch inteligente.Usina de geração própria de energia já homologado.Repleta em armários , entregue com moveis Planejados de excelente qualidade em todos os ambientes ( cozinha , área gourmet, área de serviço , dispensa , 3 suítes , escritório, closet e banheiros . Jardim todo automatizado.Esquadrias de alumínio e vidros temperado automatizadas nas 3 suites.Porcelanato 1,20x1,20 , vigas protendidas na fachada , pé direito duploÁgua quente e nicho em todos os banheiros, cozinha, área gourmet e lavabo.Churrasqueira a carvão revestida de pedra natural.Piscina toda no porcelanato com pedra natural, aquecida com energia solar, hidromassagem, prainha, iluminação em led , banheiro externo, cascata toda revestida na pedra natural com um lindo jardim suspenso e ducha.Deck de madeira natural todo no ipê em volta da piscina.Paisagismo com toda iluminação pronta já com plantas adultas, bastante área verde em volta da piscina e da casa.Projeto luminotécnico pronto em todos os ambientes da casa, led.Garagem para 6 carros sendo 3 cobertos.Balcão, pia e banheiros com mármore importado. Torneiras com Monocomando de água friaquente instaladas em todos os ambientes .Casa de Gás para gás industrial com toda tubulação pronta.Granitina nas calçadas externas e internas.Tubulação de ar condicionado toda pronto.luz natural em todos os ambientes .Construída com muito carinho para pessoas exigentes e especiais , pensando nos mínimos detalhes para o conforto e praticidade do dia a dia , com bastante espaço na área de lazer para desfrutar com os amigos e familiares sem tirar a liberdade das partes internas da casa.Excelente oportunidade , podendo ser financiado por qualquer banco, pelo investimento de R$ R$3500.000,00Residencial Portal do Sol Garden Golf, o condomínio com alta valorização em Goiânia nos últimos anos , um excelente investimento para morar ou alugar. &lt;br&gt; &lt;br&gt; &lt;br&gt; Observação: &lt;br&gt; &lt;br&gt; &lt;br&gt; Pontos Fortes: &lt;br&gt; ]]></Description>
 	<Features><Feature>Heating</Feature><Feature>Fenced Yard</Feature><Feature>Maid's Quarters</Feature><Feature>Copa</Feature><Feature>Kitchen</Feature><Feature>Pantry</Feature></Features>
 	<ListPrice currency="BRL">3500000</ListPrice><PropertyAdministrationFee currency="BRL" period="Monthly">1000.00</PropertyAdministrationFee>
 	
 	<LotArea unit="square metres">567</LotArea>
-	<LivingArea unit="square metres">269</LivingArea>
+	<LivingArea unit="square metres">290</LivingArea>
 	<Bedrooms>3</Bedrooms>
 	<Bathrooms>4</Bathrooms>
 	<Suites>0</Suites>
@@ -2014,12 +2014,12 @@
 <Details>
 	<PropertyType>Residential / Home</PropertyType>
 	<UsageType>Residential</UsageType>
-	<Description><![CDATA[Casa 3Q Alto Padrao &lt;br&gt; *Residencial Marília* &lt;br&gt; &lt;br&gt; &lt;br&gt; Preço de venda: &lt;br&gt; R$ 470mil &lt;br&gt; &lt;br&gt; Casa com 108m, de área construída &lt;br&gt; * Lote 180m * &lt;br&gt; &lt;br&gt; * Sala de estar ampla com sanca &lt;br&gt; * Cozinha ampla com bancada em granito &lt;br&gt; * Rodapé embutido &lt;br&gt; * 3 quartos, com sanca na suíte master &lt;br&gt; * Pé direito duplo na suíte master com sanca &lt;br&gt; * Toda a iluminação em LED &lt;br&gt; * Varanda gourmet com churrasqueira predial &lt;br&gt; * Piso e revestimentos em porcelanato, com acabamento de primeira qualidade. &lt;br&gt; * Área de serviço. &lt;br&gt; &lt;br&gt; Preço de venda: &lt;br&gt; *R$470 mil]]></Description>
+	<Description><![CDATA[Casa 3Q Alto Padrao*Residencial Marília* Preço de venda:R$ 470milCasa com 108m, de área construída* Lote 180m ** Sala de estar ampla com sanca* Cozinha ampla com bancada em granito* Rodapé embutido* 3 quartos, com sanca na suíte master* Pé direito duplo na suíte master com sanca* Toda a iluminação em LED* Varanda gourmet com churrasqueira predial* Piso e revestimentos em porcelanato, com acabamento de primeira qualidade.* Área de serviço. Preço de venda:*R$470 mil &lt;br&gt; &lt;br&gt; &lt;br&gt; Observação: &lt;br&gt; &lt;br&gt; &lt;br&gt; Pontos Fortes: &lt;br&gt; ]]></Description>
 	<Features><Feature>Electronic Gate</Feature><Feature>Maid's Quarters</Feature><Feature>Kitchen</Feature><Feature>Close to shopping centers</Feature><Feature>Close to schools</Feature></Features>
 	<ListPrice currency="BRL">470000</ListPrice><PropertyAdministrationFee currency="BRL" period="Monthly">0</PropertyAdministrationFee>
 	
 	<LotArea unit="square metres">180</LotArea>
-	<LivingArea unit="square metres">106</LivingArea>
+	<LivingArea unit="square metres">108</LivingArea>
 	<Bedrooms>3</Bedrooms>
 	<Bathrooms>3</Bathrooms>
 	<Suites>1</Suites>
